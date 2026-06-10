@@ -1,0 +1,15 @@
+{
+    "kmeans": {
+        "silhouette": 0.45008054422292965,
+        "n_clusters": 5
+    },
+    "hierarchical": {
+        "silhouette": 0.45008054422292965,
+        "n_clusters": 5
+    },
+    "dbscan": {
+        "silhouette": 0.4594225862927341,
+        "n_clusters": 5,
+        "noise_points": 34
+    }
+}

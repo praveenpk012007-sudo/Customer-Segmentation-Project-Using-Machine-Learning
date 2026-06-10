@@ -1,0 +1,1001 @@
+Customer ID,Age,Gender,Annual Income,Occupation,Location,Spending Score,Purchase Frequency,Average Order Value,Total Purchases,Product Categories Purchased,Customer Loyalty Score,Recency,True Segment
+CUST-0001,27,Male,89416,Healthcare,Rural,49,17,81.72,63,"Electronics, Sports & Outdoors, Home & Kitchen",5,25,Value Seekers
+CUST-0002,43,Female,114807,Engineer,Urban,89,29,263.51,165,"Apparel, Electronics",10,10,Premium High-Rollers
+CUST-0003,37,Female,125624,Executive,Urban,84,46,319.46,198,"Apparel, Electronics",7,16,Premium High-Rollers
+CUST-0004,30,Female,29036,Retail,Suburban,22,7,15.31,19,"Books, Sports & Outdoors",3,151,Frugal Savers
+CUST-0005,43,Female,117340,Executive,Urban,65,18,224.82,77,Apparel,7,49,Affluent Loyalists
+CUST-0006,46,Male,47555,Teacher,Suburban,58,17,106.76,58,Books,5,33,Value Seekers
+CUST-0007,33,Male,53049,Healthcare,Suburban,43,25,91.82,96,"Apparel, Books",5,35,Value Seekers
+CUST-0008,58,Female,26450,Unemployed,Rural,23,2,21.85,4,"Home & Kitchen, Apparel",3,93,Frugal Savers
+CUST-0009,23,Male,21611,Artist,Suburban,77,34,46.02,77,"Apparel, Sports & Outdoors, Home & Kitchen",3,10,Sloppy Spenders
+CUST-0010,50,Female,108352,Healthcare,Suburban,69,14,256.51,65,"Home & Kitchen, Books",8,53,Affluent Loyalists
+CUST-0011,43,Male,55771,Teacher,Urban,54,17,104.31,52,"Books, Apparel, Beauty",5,26,Value Seekers
+CUST-0012,20,Female,43003,Artist,Suburban,86,37,36.53,142,Beauty,5,18,Sloppy Spenders
+CUST-0013,40,Female,60856,Writer,Rural,64,24,77.13,91,"Home & Kitchen, Books",6,20,Value Seekers
+CUST-0014,48,Female,110221,Engineer,Suburban,92,36,322.37,195,Apparel,9,11,Premium High-Rollers
+CUST-0015,64,Female,114761,Healthcare,Rural,37,14,259.82,70,"Sports & Outdoors, Electronics",8,43,Affluent Loyalists
+CUST-0016,53,Male,112569,Healthcare,Urban,42,15,261.56,69,"Electronics, Home & Kitchen, Books",7,47,Affluent Loyalists
+CUST-0017,21,Female,72677,Writer,Suburban,37,19,84.01,83,Home & Kitchen,6,24,Value Seekers
+CUST-0018,48,Male,88538,Professional,Suburban,58,13,252.41,58,"Electronics, Home & Kitchen",7,39,Affluent Loyalists
+CUST-0019,20,Male,38378,Retail,Urban,75,26,36.42,79,"Apparel, Electronics, Beauty",5,27,Sloppy Spenders
+CUST-0020,21,Female,51977,Unemployed,Suburban,92,29,40.16,87,Electronics,5,10,Sloppy Spenders
+CUST-0021,33,Male,78967,Writer,Rural,66,19,90.13,79,"Sports & Outdoors, Books",6,61,Value Seekers
+CUST-0022,38,Female,61848,Teacher,Rural,66,25,96.06,110,Electronics,6,28,Value Seekers
+CUST-0023,51,Male,110631,Engineer,Urban,97,29,270.47,140,"Electronics, Apparel, Sports & Outdoors",8,21,Premium High-Rollers
+CUST-0024,37,Female,67790,Teacher,Urban,50,28,86.13,122,Books,6,27,Value Seekers
+CUST-0025,18,Female,27540,Retail,Urban,15,5,26.71,14,Apparel,4,154,Frugal Savers
+CUST-0026,40,Male,75706,Healthcare,Suburban,55,18,94.87,51,Electronics,3,47,Value Seekers
+CUST-0027,35,Male,79834,Healthcare,Suburban,45,15,71.28,65,Sports & Outdoors,6,40,Value Seekers
+CUST-0028,40,Female,71109,Teacher,Urban,61,26,92.6,78,Electronics,5,19,Value Seekers
+CUST-0029,28,Male,75615,Healthcare,Urban,45,9,95.86,31,"Apparel, Electronics",4,43,Value Seekers
+CUST-0030,47,Female,110294,Healthcare,Rural,59,20,278.78,121,"Electronics, Sports & Outdoors, Books",10,33,Affluent Loyalists
+CUST-0031,36,Male,103298,Professional,Suburban,47,9,240.3,33,Electronics,6,70,Affluent Loyalists
+CUST-0032,24,Female,75002,Healthcare,Urban,48,21,90.77,81,"Books, Home & Kitchen, Apparel",6,19,Value Seekers
+CUST-0033,64,Male,29351,Student,Urban,21,8,37.39,21,Home & Kitchen,4,89,Frugal Savers
+CUST-0034,32,Male,59721,Professional,Rural,47,23,125.71,100,"Home & Kitchen, Books",6,45,Value Seekers
+CUST-0035,46,Male,148192,Engineer,Urban,89,35,384.42,217,"Apparel, Sports & Outdoors",10,7,Premium High-Rollers
+CUST-0036,39,Male,50966,Healthcare,Suburban,49,23,94.51,60,Electronics,3,29,Value Seekers
+CUST-0037,40,Male,116732,Professional,Urban,47,21,251.31,109,"Apparel, Electronics",9,46,Affluent Loyalists
+CUST-0038,25,Female,35459,Artist,Suburban,69,41,45.42,105,"Books, Electronics",4,23,Sloppy Spenders
+CUST-0039,38,Male,71156,Healthcare,Rural,49,22,97.88,91,Beauty,7,27,Value Seekers
+CUST-0040,43,Female,152856,Professional,Suburban,73,30,283.82,144,Electronics,8,11,Premium High-Rollers
+CUST-0041,50,Male,54923,Writer,Rural,70,18,101.02,78,Books,7,44,Value Seekers
+CUST-0042,31,Female,23811,Artist,Urban,88,36,40.13,78,"Electronics, Home & Kitchen",3,8,Sloppy Spenders
+CUST-0043,48,Male,132178,Professional,Rural,98,34,342.65,198,Sports & Outdoors,9,3,Premium High-Rollers
+CUST-0044,61,Female,70597,Writer,Urban,42,25,70.08,88,Apparel,5,17,Value Seekers
+CUST-0045,38,Male,29565,Student,Urban,19,3,40.31,8,"Home & Kitchen, Books, Sports & Outdoors",3,124,Frugal Savers
+CUST-0046,51,Female,62054,Teacher,Urban,54,20,90.21,80,Books,6,40,Value Seekers
+CUST-0047,25,Male,41445,Artist,Rural,68,54,26.39,165,Home & Kitchen,5,19,Sloppy Spenders
+CUST-0048,18,Male,71384,Professional,Urban,46,25,129.06,91,Apparel,6,32,Value Seekers
+CUST-0049,52,Female,67611,Professional,Urban,50,17,83.31,43,Home & Kitchen,3,30,Value Seekers
+CUST-0050,60,Female,51677,Writer,Urban,52,16,87.31,62,Sports & Outdoors,6,38,Value Seekers
+CUST-0051,27,Male,27507,Student,Suburban,78,43,38.97,137,"Apparel, Home & Kitchen",5,10,Sloppy Spenders
+CUST-0052,33,Female,57878,Professional,Urban,36,26,96.1,84,Apparel,4,17,Value Seekers
+CUST-0053,60,Male,101621,Healthcare,Urban,45,12,252.35,48,"Home & Kitchen, Electronics",6,44,Affluent Loyalists
+CUST-0054,25,Male,36584,Retail,Urban,83,37,39.53,94,Beauty,3,11,Sloppy Spenders
+CUST-0055,30,Male,34856,Artist,Suburban,82,36,46.1,90,"Sports & Outdoors, Beauty",3,18,Sloppy Spenders
+CUST-0056,35,Female,75216,Teacher,Urban,40,19,102.34,49,Beauty,4,37,Value Seekers
+CUST-0057,22,Female,26539,Student,Rural,80,39,58.63,144,"Beauty, Apparel, Electronics",5,17,Sloppy Spenders
+CUST-0058,58,Male,121396,Professional,Rural,51,13,257.72,64,Home & Kitchen,8,45,Affluent Loyalists
+CUST-0059,32,Female,63818,Healthcare,Suburban,39,22,70.56,95,Electronics,6,50,Value Seekers
+CUST-0060,53,Male,32269,Retired,Rural,9,12,28.27,27,Books,2,201,Frugal Savers
+CUST-0061,37,Female,108900,Engineer,Urban,82,26,280.97,160,"Home & Kitchen, Electronics, Apparel",10,7,Premium High-Rollers
+CUST-0062,34,Female,37996,Student,Urban,77,25,41.49,55,"Apparel, Electronics",2,2,Sloppy Spenders
+CUST-0063,23,Male,34864,Retail,Urban,9,5,38.52,13,"Books, Home & Kitchen",3,186,Frugal Savers
+CUST-0064,52,Female,26137,Student,Urban,20,2,50.85,3,Apparel,1,133,Frugal Savers
+CUST-0065,33,Male,76865,Writer,Suburban,38,24,79.36,103,"Books, Apparel",7,27,Value Seekers
+CUST-0066,39,Female,57058,Professional,Rural,31,19,77.2,100,Electronics,9,23,Value Seekers
+CUST-0067,35,Male,59952,Healthcare,Suburban,41,16,65.99,55,"Electronics, Home & Kitchen",4,19,Value Seekers
+CUST-0068,26,Female,33806,Student,Rural,80,38,50.97,77,"Beauty, Apparel, Home & Kitchen",3,11,Sloppy Spenders
+CUST-0069,20,Female,38771,Artist,Urban,81,47,47.03,51,"Apparel, Books",1,25,Sloppy Spenders
+CUST-0070,66,Female,28750,Retired,Rural,21,3,23.17,8,Books,3,121,Frugal Savers
+CUST-0071,59,Female,30058,Retail,Urban,30,3,16.88,7,"Books, Sports & Outdoors",3,160,Frugal Savers
+CUST-0072,40,Female,69948,Professional,Suburban,48,21,103.34,82,Home & Kitchen,5,36,Value Seekers
+CUST-0073,51,Female,110557,Executive,Urban,41,17,269.36,106,"Sports & Outdoors, Apparel",10,40,Affluent Loyalists
+CUST-0074,43,Female,141278,Professional,Rural,93,30,318.34,182,Electronics,10,8,Premium High-Rollers
+CUST-0075,38,Female,39286,Unemployed,Urban,8,1,33.52,1,"Books, Home & Kitchen",2,104,Frugal Savers
+CUST-0076,26,Female,20225,Student,Urban,81,51,35.71,120,"Beauty, Apparel",2,19,Sloppy Spenders
+CUST-0077,57,Female,118670,Executive,Urban,59,17,221.67,84,Electronics,8,63,Affluent Loyalists
+CUST-0078,54,Female,115335,Executive,Urban,45,18,198.47,83,Home & Kitchen,8,44,Affluent Loyalists
+CUST-0079,45,Male,72254,Teacher,Rural,42,21,94.95,64,Apparel,4,45,Value Seekers
+CUST-0080,27,Female,31231,Student,Urban,92,47,35.21,123,"Beauty, Apparel",4,15,Sloppy Spenders
+CUST-0081,38,Male,34534,Retired,Rural,20,8,28.42,25,Apparel,4,168,Frugal Savers
+CUST-0082,71,Male,25879,Retail,Urban,3,7,33.0,11,Books,2,146,Frugal Savers
+CUST-0083,26,Male,26817,Unemployed,Suburban,83,28,48.99,79,Sports & Outdoors,4,11,Sloppy Spenders
+CUST-0084,52,Male,67171,Writer,Rural,47,29,119.61,130,Apparel,6,41,Value Seekers
+CUST-0085,49,Male,23886,Student,Suburban,22,5,16.8,10,Books,2,142,Frugal Savers
+CUST-0086,57,Male,38300,Retail,Urban,32,2,25.58,4,Books,3,136,Frugal Savers
+CUST-0087,30,Female,41801,Unemployed,Urban,82,39,41.78,178,"Apparel, Beauty",7,17,Sloppy Spenders
+CUST-0088,50,Male,20575,Student,Suburban,25,6,22.84,8,"Electronics, Beauty",1,222,Frugal Savers
+CUST-0089,70,Female,108324,Healthcare,Suburban,66,10,268.38,43,Home & Kitchen,6,35,Affluent Loyalists
+CUST-0090,55,Female,74684,Professional,Rural,45,23,102.61,101,"Sports & Outdoors, Books",6,27,Value Seekers
+CUST-0091,49,Female,113945,Professional,Suburban,58,16,298.41,77,"Books, Home & Kitchen",8,41,Affluent Loyalists
+CUST-0092,49,Male,109892,Professional,Rural,94,43,383.45,174,"Apparel, Electronics",6,17,Premium High-Rollers
+CUST-0093,18,Female,61170,Professional,Urban,50,27,88.19,91,"Home & Kitchen, Books",5,18,Value Seekers
+CUST-0094,26,Female,26376,Student,Suburban,30,6,33.04,8,Home & Kitchen,1,128,Frugal Savers
+CUST-0095,39,Female,81920,Healthcare,Suburban,57,14,80.16,58,"Apparel, Home & Kitchen",7,20,Value Seekers
+CUST-0096,35,Female,66561,Professional,Urban,56,24,60.85,98,"Home & Kitchen, Apparel",6,52,Value Seekers
+CUST-0097,44,Male,60991,Healthcare,Rural,56,19,122.29,65,"Apparel, Beauty",5,32,Value Seekers
+CUST-0098,35,Female,148368,Executive,Urban,97,25,330.71,149,"Electronics, Apparel, Beauty",10,3,Premium High-Rollers
+CUST-0099,49,Female,35224,Retired,Suburban,25,5,24.01,14,Beauty,4,200,Frugal Savers
+CUST-0100,65,Female,24269,Retired,Urban,25,8,30.87,18,Books,3,245,Frugal Savers
+CUST-0101,20,Female,61710,Professional,Suburban,43,22,96.66,86,Books,6,23,Value Seekers
+CUST-0102,51,Male,21446,Unemployed,Urban,17,9,31.13,32,"Apparel, Books",6,167,Frugal Savers
+CUST-0103,36,Female,112382,Executive,Suburban,78,27,322.4,133,"Electronics, Home & Kitchen",7,9,Premium High-Rollers
+CUST-0104,27,Female,31491,Unemployed,Suburban,93,46,51.0,110,Beauty,3,13,Sloppy Spenders
+CUST-0105,31,Male,94292,Healthcare,Rural,57,14,87.26,62,"Apparel, Electronics",7,22,Value Seekers
+CUST-0106,41,Female,39117,Teacher,Urban,52,23,83.1,95,Electronics,6,17,Value Seekers
+CUST-0107,47,Female,150614,Engineer,Suburban,84,24,291.63,134,"Electronics, Apparel",9,14,Premium High-Rollers
+CUST-0108,33,Male,19798,Retail,Suburban,18,3,15.58,8,Books,3,184,Frugal Savers
+CUST-0109,40,Female,116952,Professional,Urban,39,19,262.49,100,"Home & Kitchen, Electronics",9,43,Affluent Loyalists
+CUST-0110,39,Male,26962,Retired,Urban,33,2,17.09,7,"Books, Beauty, Home & Kitchen",5,140,Frugal Savers
+CUST-0111,41,Male,149676,Executive,Rural,82,22,334.66,101,"Apparel, Electronics, Sports & Outdoors",8,17,Premium High-Rollers
+CUST-0112,40,Female,109793,Executive,Rural,82,42,293.72,175,Apparel,7,14,Premium High-Rollers
+CUST-0113,49,Female,118648,Executive,Urban,79,44,307.09,226,"Electronics, Sports & Outdoors",8,18,Premium High-Rollers
+CUST-0114,51,Female,32989,Retail,Urban,19,11,33.37,23,Books,3,109,Frugal Savers
+CUST-0115,49,Male,134515,Executive,Urban,42,19,239.5,89,"Beauty, Home & Kitchen, Electronics",8,76,Affluent Loyalists
+CUST-0116,44,Male,67056,Healthcare,Urban,49,26,103.67,112,"Home & Kitchen, Apparel",6,15,Value Seekers
+CUST-0117,47,Male,70050,Teacher,Suburban,40,20,114.9,75,Books,6,35,Value Seekers
+CUST-0118,41,Female,56041,Professional,Urban,53,27,85.85,101,Beauty,5,30,Value Seekers
+CUST-0119,26,Male,38802,Retail,Rural,86,15,42.12,25,Beauty,2,23,Sloppy Spenders
+CUST-0120,46,Male,147498,Professional,Urban,84,36,286.57,200,"Apparel, Home & Kitchen",10,10,Premium High-Rollers
+CUST-0121,41,Female,109959,Healthcare,Rural,53,13,270.89,64,Apparel,8,46,Affluent Loyalists
+CUST-0122,64,Male,117412,Healthcare,Urban,61,11,281.7,54,Home & Kitchen,8,28,Affluent Loyalists
+CUST-0123,26,Female,71486,Professional,Suburban,38,16,87.08,71,Home & Kitchen,6,11,Value Seekers
+CUST-0124,51,Female,118326,Executive,Rural,53,18,292.84,81,Electronics,8,47,Affluent Loyalists
+CUST-0125,43,Male,26777,Student,Urban,12,3,28.19,7,"Apparel, Books",3,191,Frugal Savers
+CUST-0126,35,Male,20117,Student,Urban,11,5,30.89,15,Books,4,109,Frugal Savers
+CUST-0127,45,Male,55457,Professional,Rural,52,15,102.0,46,Apparel,5,13,Value Seekers
+CUST-0128,48,Male,78120,Healthcare,Rural,31,23,116.44,76,Electronics,4,35,Value Seekers
+CUST-0129,46,Female,160862,Engineer,Urban,88,30,312.68,169,Home & Kitchen,10,8,Premium High-Rollers
+CUST-0130,35,Female,25015,Retail,Urban,14,6,35.11,15,Beauty,3,221,Frugal Savers
+CUST-0131,47,Male,73054,Teacher,Urban,60,19,67.54,78,"Apparel, Sports & Outdoors",6,33,Value Seekers
+CUST-0132,50,Female,71800,Writer,Urban,41,25,90.92,102,Apparel,6,17,Value Seekers
+CUST-0133,42,Female,112444,Professional,Rural,56,15,265.64,77,"Electronics, Books",8,48,Affluent Loyalists
+CUST-0134,41,Male,122468,Executive,Urban,91,36,317.0,177,Home & Kitchen,7,6,Premium High-Rollers
+CUST-0135,37,Female,45599,Healthcare,Rural,46,26,103.19,74,Beauty,4,24,Value Seekers
+CUST-0136,22,Female,38434,Student,Suburban,87,38,47.97,81,"Electronics, Apparel, Books",2,18,Sloppy Spenders
+CUST-0137,50,Male,110248,Executive,Urban,92,39,271.52,216,Apparel,9,13,Premium High-Rollers
+CUST-0138,26,Male,45460,Retail,Rural,82,38,44.84,112,Beauty,3,14,Sloppy Spenders
+CUST-0139,29,Female,78859,Writer,Rural,45,26,100.51,117,Apparel,8,27,Value Seekers
+CUST-0140,46,Female,102132,Professional,Urban,56,10,211.81,52,Electronics,9,46,Affluent Loyalists
+CUST-0141,41,Female,79635,Writer,Suburban,52,25,104.8,135,"Home & Kitchen, Books",9,11,Value Seekers
+CUST-0142,31,Male,73799,Writer,Suburban,59,17,100.83,76,Apparel,6,23,Value Seekers
+CUST-0143,48,Male,107787,Professional,Rural,50,6,243.39,19,Home & Kitchen,5,51,Affluent Loyalists
+CUST-0144,37,Male,104180,Healthcare,Urban,62,5,206.77,20,Books,7,24,Affluent Loyalists
+CUST-0145,28,Male,35170,Retail,Rural,98,41,37.92,78,"Beauty, Apparel",1,2,Sloppy Spenders
+CUST-0146,25,Female,32864,Retired,Rural,24,8,20.36,16,"Books, Sports & Outdoors",3,198,Frugal Savers
+CUST-0147,49,Male,79570,Professional,Urban,59,13,98.1,47,"Electronics, Home & Kitchen, Apparel",6,33,Value Seekers
+CUST-0148,26,Male,41386,Student,Urban,83,37,51.18,131,Beauty,6,14,Sloppy Spenders
+CUST-0149,22,Male,46467,Artist,Urban,88,45,26.81,94,"Beauty, Apparel",2,2,Sloppy Spenders
+CUST-0150,51,Male,115533,Executive,Urban,85,35,313.55,142,Electronics,7,18,Premium High-Rollers
+CUST-0151,30,Female,51285,Unemployed,Suburban,85,45,27.33,66,Beauty,1,9,Sloppy Spenders
+CUST-0152,22,Male,44384,Artist,Urban,87,41,49.48,63,Beauty,1,7,Sloppy Spenders
+CUST-0153,57,Female,25195,Unemployed,Suburban,13,7,46.27,17,Books,3,178,Frugal Savers
+CUST-0154,38,Female,29751,Retired,Urban,27,10,39.02,15,Books,2,92,Frugal Savers
+CUST-0155,37,Male,15412,Unemployed,Rural,14,6,27.11,18,"Books, Beauty",5,150,Frugal Savers
+CUST-0156,43,Female,70404,Teacher,Suburban,30,35,90.95,166,"Sports & Outdoors, Apparel",7,26,Value Seekers
+CUST-0157,19,Male,28644,Student,Rural,77,35,52.23,75,"Apparel, Beauty",2,30,Sloppy Spenders
+CUST-0158,50,Female,33718,Retail,Suburban,24,7,34.13,15,"Books, Sports & Outdoors",2,169,Frugal Savers
+CUST-0159,27,Female,25980,Artist,Urban,99,48,62.25,149,"Apparel, Electronics",5,17,Sloppy Spenders
+CUST-0160,57,Female,120475,Professional,Suburban,48,14,271.02,62,Home & Kitchen,7,54,Affluent Loyalists
+CUST-0161,21,Female,39668,Student,Suburban,89,45,58.01,113,Apparel,3,29,Sloppy Spenders
+CUST-0162,45,Male,71924,Writer,Urban,45,21,68.46,76,Beauty,5,25,Value Seekers
+CUST-0163,26,Male,47768,Artist,Urban,86,49,24.27,140,"Books, Apparel",3,16,Sloppy Spenders
+CUST-0164,28,Male,67344,Healthcare,Rural,65,29,75.08,120,"Books, Sports & Outdoors, Beauty",6,21,Value Seekers
+CUST-0165,18,Male,67698,Writer,Urban,49,27,99.32,82,Beauty,4,27,Value Seekers
+CUST-0166,40,Male,74704,Professional,Rural,41,14,107.27,59,Home & Kitchen,6,20,Value Seekers
+CUST-0167,41,Male,93049,Executive,Suburban,37,15,204.24,58,"Home & Kitchen, Electronics",6,41,Affluent Loyalists
+CUST-0168,18,Male,32848,Artist,Rural,95,35,37.81,65,Apparel,2,15,Sloppy Spenders
+CUST-0169,28,Male,113066,Healthcare,Urban,64,9,270.11,43,Electronics,8,10,Affluent Loyalists
+CUST-0170,29,Male,76490,Teacher,Suburban,64,32,101.49,152,Beauty,7,49,Value Seekers
+CUST-0171,31,Female,29479,Unemployed,Rural,23,8,42.64,15,Books,1,113,Frugal Savers
+CUST-0172,31,Female,129927,Executive,Suburban,92,24,291.23,130,"Apparel, Sports & Outdoors, Home & Kitchen",8,18,Premium High-Rollers
+CUST-0173,23,Female,25142,Retail,Urban,88,44,45.48,136,Beauty,4,12,Sloppy Spenders
+CUST-0174,23,Female,81612,Teacher,Urban,42,24,93.17,92,"Apparel, Home & Kitchen",5,34,Value Seekers
+CUST-0175,35,Female,67992,Healthcare,Rural,39,25,108.23,85,Home & Kitchen,5,25,Value Seekers
+CUST-0176,52,Female,93870,Healthcare,Urban,38,15,254.51,72,"Electronics, Home & Kitchen",8,53,Affluent Loyalists
+CUST-0177,41,Male,118953,Professional,Suburban,44,17,300.51,73,"Electronics, Home & Kitchen",7,15,Affluent Loyalists
+CUST-0178,30,Female,33979,Artist,Rural,95,30,44.88,54,"Apparel, Electronics",2,17,Sloppy Spenders
+CUST-0179,21,Male,44707,Retail,Rural,85,52,38.96,124,"Home & Kitchen, Beauty",3,17,Sloppy Spenders
+CUST-0180,36,Male,60684,Writer,Urban,41,16,83.76,77,Apparel,7,38,Value Seekers
+CUST-0181,40,Male,23055,Retail,Suburban,25,4,20.63,11,Home & Kitchen,3,91,Frugal Savers
+CUST-0182,21,Female,74504,Professional,Urban,37,27,80.03,94,"Apparel, Sports & Outdoors",5,32,Value Seekers
+CUST-0183,35,Female,70203,Teacher,Suburban,48,21,104.63,61,"Apparel, Home & Kitchen",4,37,Value Seekers
+CUST-0184,58,Female,27638,Student,Urban,23,7,21.99,20,Books,3,209,Frugal Savers
+CUST-0185,28,Female,123165,Professional,Rural,50,11,270.8,46,"Home & Kitchen, Books",7,60,Affluent Loyalists
+CUST-0186,43,Female,55731,Writer,Urban,46,25,92.94,115,Apparel,7,28,Value Seekers
+CUST-0187,36,Male,62517,Teacher,Urban,51,24,111.76,114,Apparel,7,26,Value Seekers
+CUST-0188,29,Male,30429,Retail,Urban,19,6,22.49,13,"Home & Kitchen, Books",3,167,Frugal Savers
+CUST-0189,20,Male,26968,Retail,Suburban,86,42,37.78,130,"Beauty, Apparel",4,11,Sloppy Spenders
+CUST-0190,47,Male,133384,Professional,Rural,49,18,325.71,102,"Electronics, Books, Home & Kitchen",10,30,Affluent Loyalists
+CUST-0191,24,Male,73142,Healthcare,Urban,54,21,111.87,83,Electronics,5,35,Value Seekers
+CUST-0192,28,Male,71503,Teacher,Urban,52,22,115.2,91,"Apparel, Beauty",6,14,Value Seekers
+CUST-0193,35,Female,23856,Retired,Urban,12,3,29.46,5,Sports & Outdoors,1,180,Frugal Savers
+CUST-0194,62,Female,33500,Unemployed,Rural,14,6,10.09,17,Books,4,116,Frugal Savers
+CUST-0195,58,Male,31847,Student,Rural,37,4,36.65,6,"Apparel, Books, Home & Kitchen",1,77,Frugal Savers
+CUST-0196,29,Male,109833,Healthcare,Urban,48,13,293.31,47,Electronics,6,57,Affluent Loyalists
+CUST-0197,42,Male,35607,Student,Suburban,19,7,17.02,20,"Home & Kitchen, Books",3,137,Frugal Savers
+CUST-0198,24,Female,33161,Artist,Suburban,79,43,74.85,136,"Beauty, Apparel",4,12,Sloppy Spenders
+CUST-0199,31,Female,82776,Healthcare,Urban,27,19,104.29,72,"Apparel, Home & Kitchen",6,44,Value Seekers
+CUST-0200,43,Female,126744,Engineer,Rural,86,49,337.32,206,"Apparel, Electronics, Sports & Outdoors",7,9,Premium High-Rollers
+CUST-0201,32,Female,46075,Retail,Urban,84,57,43.98,177,"Beauty, Sports & Outdoors",5,15,Sloppy Spenders
+CUST-0202,49,Female,43724,Unemployed,Suburban,11,9,37.97,25,"Books, Home & Kitchen",3,229,Frugal Savers
+CUST-0203,45,Female,79643,Professional,Suburban,54,14,223.09,58,"Books, Home & Kitchen",7,44,Affluent Loyalists
+CUST-0204,21,Female,19987,Artist,Suburban,89,36,33.1,85,Beauty,3,13,Sloppy Spenders
+CUST-0205,44,Female,134584,Engineer,Suburban,96,26,324.16,130,Apparel,8,19,Premium High-Rollers
+CUST-0206,27,Female,128936,Executive,Urban,43,10,201.71,46,Books,7,34,Affluent Loyalists
+CUST-0207,54,Female,65819,Writer,Suburban,43,18,78.66,70,"Apparel, Electronics",5,26,Value Seekers
+CUST-0208,28,Female,27509,Retail,Urban,24,10,49.36,27,"Books, Apparel",4,182,Frugal Savers
+CUST-0209,46,Female,139384,Executive,Rural,83,38,330.42,172,Electronics,8,6,Premium High-Rollers
+CUST-0210,20,Female,71728,Writer,Urban,53,15,90.16,74,"Electronics, Beauty",8,31,Value Seekers
+CUST-0211,54,Female,31674,Unemployed,Suburban,11,5,29.69,9,"Home & Kitchen, Electronics",2,165,Frugal Savers
+CUST-0212,50,Female,68351,Writer,Suburban,41,13,72.09,47,"Beauty, Electronics",5,28,Value Seekers
+CUST-0213,42,Female,31362,Unemployed,Suburban,8,6,38.95,12,Books,3,181,Frugal Savers
+CUST-0214,64,Female,24883,Student,Urban,21,6,30.43,16,"Books, Home & Kitchen",3,116,Frugal Savers
+CUST-0215,26,Male,45646,Artist,Suburban,90,45,35.2,228,Books,8,7,Sloppy Spenders
+CUST-0216,22,Female,31961,Artist,Suburban,86,43,43.94,72,"Home & Kitchen, Sports & Outdoors",1,19,Sloppy Spenders
+CUST-0217,48,Female,28448,Retired,Urban,29,5,28.54,12,Books,2,165,Frugal Savers
+CUST-0218,53,Male,104106,Professional,Urban,52,13,242.76,55,"Apparel, Electronics",7,52,Affluent Loyalists
+CUST-0219,36,Male,97962,Executive,Urban,56,16,235.33,73,Home & Kitchen,7,52,Affluent Loyalists
+CUST-0220,58,Female,108071,Professional,Urban,65,14,255.68,61,Apparel,7,59,Affluent Loyalists
+CUST-0221,41,Female,48723,Professional,Rural,47,26,94.27,77,"Apparel, Books",4,29,Value Seekers
+CUST-0222,30,Male,42403,Student,Urban,85,55,45.74,187,"Books, Beauty, Apparel",5,15,Sloppy Spenders
+CUST-0223,43,Male,103530,Healthcare,Rural,49,18,216.85,87,Home & Kitchen,8,63,Affluent Loyalists
+CUST-0224,44,Female,139752,Executive,Suburban,77,20,265.84,101,Electronics,9,69,Affluent Loyalists
+CUST-0225,51,Male,116896,Professional,Suburban,62,18,291.16,97,Beauty,8,73,Affluent Loyalists
+CUST-0226,39,Male,69412,Writer,Suburban,32,25,98.23,88,Home & Kitchen,6,69,Value Seekers
+CUST-0227,42,Male,118319,Healthcare,Rural,50,6,253.94,28,Home & Kitchen,8,58,Affluent Loyalists
+CUST-0228,52,Female,75428,Healthcare,Urban,50,18,92.51,76,Electronics,7,31,Value Seekers
+CUST-0229,65,Female,34468,Retired,Suburban,15,3,41.06,11,Books,5,51,Frugal Savers
+CUST-0230,50,Female,102029,Professional,Suburban,63,13,225.39,71,"Home & Kitchen, Electronics, Apparel",8,48,Affluent Loyalists
+CUST-0231,50,Female,74106,Executive,Urban,53,8,286.18,43,"Books, Electronics",8,52,Affluent Loyalists
+CUST-0232,51,Male,75270,Professional,Urban,53,28,84.39,72,Beauty,4,19,Value Seekers
+CUST-0233,49,Female,24577,Retired,Suburban,5,6,14.7,9,Books,2,88,Frugal Savers
+CUST-0234,55,Female,58876,Writer,Urban,51,22,111.15,78,"Electronics, Apparel, Books",5,46,Value Seekers
+CUST-0235,24,Male,29564,Retail,Urban,87,58,27.56,165,Electronics,4,14,Sloppy Spenders
+CUST-0236,54,Female,97082,Healthcare,Suburban,57,17,259.18,83,"Electronics, Home & Kitchen",7,47,Affluent Loyalists
+CUST-0237,22,Male,39413,Student,Rural,93,38,40.89,149,Books,5,1,Sloppy Spenders
+CUST-0238,38,Female,113596,Executive,Suburban,83,42,381.42,245,Electronics,9,10,Premium High-Rollers
+CUST-0239,40,Female,120545,Engineer,Suburban,74,41,336.13,215,Electronics,9,4,Premium High-Rollers
+CUST-0240,50,Male,60943,Writer,Suburban,42,19,95.82,79,Apparel,6,14,Value Seekers
+CUST-0241,52,Female,118312,Professional,Urban,42,21,256.07,120,"Electronics, Books",9,34,Affluent Loyalists
+CUST-0242,31,Female,35022,Unemployed,Rural,96,29,40.86,55,Beauty,1,17,Sloppy Spenders
+CUST-0243,37,Female,72196,Writer,Rural,43,28,110.63,119,Sports & Outdoors,6,28,Value Seekers
+CUST-0244,43,Male,50305,Healthcare,Suburban,45,21,109.24,100,Home & Kitchen,7,29,Value Seekers
+CUST-0245,30,Male,65752,Professional,Suburban,40,23,89.4,69,"Apparel, Electronics",5,24,Value Seekers
+CUST-0246,37,Female,76233,Teacher,Urban,41,26,65.5,136,Home & Kitchen,8,43,Value Seekers
+CUST-0247,21,Male,40240,Retail,Urban,89,37,25.15,75,Apparel,3,19,Sloppy Spenders
+CUST-0248,20,Male,29791,Retail,Urban,80,46,42.39,176,Apparel,6,17,Sloppy Spenders
+CUST-0249,29,Male,74082,Teacher,Rural,39,25,79.97,91,"Beauty, Books",5,15,Value Seekers
+CUST-0250,33,Male,70458,Healthcare,Urban,26,28,84.46,153,"Home & Kitchen, Beauty",8,31,Value Seekers
+CUST-0251,39,Female,72254,Teacher,Suburban,51,28,80.72,108,Electronics,5,22,Value Seekers
+CUST-0252,54,Female,21962,Retired,Suburban,17,5,27.03,10,"Home & Kitchen, Books",2,168,Frugal Savers
+CUST-0253,30,Male,80496,Teacher,Urban,56,21,88.73,53,Apparel,3,19,Value Seekers
+CUST-0254,57,Female,154332,Executive,Rural,99,30,320.02,160,"Apparel, Electronics, Home & Kitchen",9,8,Premium High-Rollers
+CUST-0255,23,Male,76741,Writer,Suburban,52,27,71.92,119,Electronics,6,27,Value Seekers
+CUST-0256,39,Male,74654,Healthcare,Urban,65,17,89.33,61,Beauty,6,36,Value Seekers
+CUST-0257,46,Female,101433,Engineer,Urban,95,36,382.35,148,Beauty,7,9,Premium High-Rollers
+CUST-0258,22,Female,128644,Engineer,Urban,93,33,240.15,176,"Apparel, Electronics",8,1,Premium High-Rollers
+CUST-0259,48,Female,120630,Executive,Suburban,88,33,364.99,191,Electronics,9,11,Premium High-Rollers
+CUST-0260,30,Female,123462,Healthcare,Suburban,78,15,222.88,62,"Electronics, Home & Kitchen",6,48,Affluent Loyalists
+CUST-0261,38,Female,111627,Professional,Urban,65,17,263.86,83,"Books, Apparel, Sports & Outdoors",7,70,Affluent Loyalists
+CUST-0262,39,Female,74789,Professional,Rural,48,19,89.89,73,Apparel,6,30,Value Seekers
+CUST-0263,40,Female,67696,Healthcare,Urban,43,33,80.43,70,Apparel,3,45,Value Seekers
+CUST-0264,37,Male,117499,Engineer,Suburban,85,28,305.65,127,"Apparel, Books",8,15,Premium High-Rollers
+CUST-0265,68,Female,30004,Retail,Urban,11,6,38.5,15,Books,3,211,Frugal Savers
+CUST-0266,34,Female,123141,Professional,Urban,59,12,276.96,54,Home & Kitchen,8,32,Affluent Loyalists
+CUST-0267,41,Female,63107,Healthcare,Rural,37,27,100.41,68,Electronics,4,41,Value Seekers
+CUST-0268,23,Male,61926,Professional,Suburban,49,24,101.27,67,"Books, Home & Kitchen",3,40,Value Seekers
+CUST-0269,23,Female,35970,Unemployed,Suburban,83,41,40.91,114,Beauty,3,18,Sloppy Spenders
+CUST-0270,41,Female,64123,Teacher,Urban,46,19,76.17,66,Apparel,5,24,Value Seekers
+CUST-0271,24,Female,31563,Student,Urban,86,42,38.52,100,"Apparel, Beauty",2,19,Sloppy Spenders
+CUST-0272,51,Male,18174,Student,Suburban,20,6,31.05,12,Electronics,2,104,Frugal Savers
+CUST-0273,31,Female,26957,Retail,Suburban,82,42,45.52,107,"Apparel, Beauty",4,6,Sloppy Spenders
+CUST-0274,37,Male,59025,Healthcare,Urban,39,24,89.78,81,Sports & Outdoors,5,35,Value Seekers
+CUST-0275,59,Male,98945,Healthcare,Suburban,58,5,233.48,30,Home & Kitchen,10,60,Affluent Loyalists
+CUST-0276,54,Female,121273,Engineer,Rural,80,33,402.72,151,"Electronics, Apparel",7,6,Premium High-Rollers
+CUST-0277,44,Female,118593,Healthcare,Suburban,49,14,218.73,72,"Electronics, Home & Kitchen",9,36,Affluent Loyalists
+CUST-0278,54,Male,121669,Executive,Rural,82,40,313.07,192,Electronics,8,11,Premium High-Rollers
+CUST-0279,34,Female,125072,Executive,Urban,92,27,318.25,116,"Beauty, Apparel",7,13,Premium High-Rollers
+CUST-0280,40,Male,100016,Executive,Urban,48,11,218.01,65,"Electronics, Home & Kitchen",10,64,Affluent Loyalists
+CUST-0281,63,Female,124190,Executive,Urban,53,18,307.1,98,"Electronics, Books",8,52,Affluent Loyalists
+CUST-0282,47,Male,17120,Student,Urban,11,11,31.09,30,Books,3,178,Frugal Savers
+CUST-0283,49,Male,115003,Healthcare,Rural,58,11,265.93,58,Home & Kitchen,9,45,Affluent Loyalists
+CUST-0284,18,Female,41571,Retail,Urban,85,45,49.46,124,Beauty,3,22,Sloppy Spenders
+CUST-0285,29,Female,67649,Writer,Urban,43,16,98.88,69,"Electronics, Beauty",6,37,Value Seekers
+CUST-0286,45,Female,96323,Executive,Suburban,62,11,218.2,44,"Electronics, Sports & Outdoors",7,43,Affluent Loyalists
+CUST-0287,41,Female,60780,Teacher,Urban,56,27,103.3,103,Apparel,5,27,Value Seekers
+CUST-0288,68,Female,139822,Executive,Suburban,57,20,245.45,92,"Home & Kitchen, Electronics",8,57,Affluent Loyalists
+CUST-0289,33,Female,111963,Professional,Suburban,86,31,304.63,181,Sports & Outdoors,9,16,Premium High-Rollers
+CUST-0290,62,Female,27634,Student,Rural,21,2,19.97,3,"Books, Apparel",1,192,Frugal Savers
+CUST-0291,42,Female,146378,Professional,Urban,73,29,337.26,146,"Apparel, Home & Kitchen, Electronics",9,9,Premium High-Rollers
+CUST-0292,36,Female,108863,Engineer,Urban,85,37,347.18,219,Electronics,9,10,Premium High-Rollers
+CUST-0293,20,Female,41202,Unemployed,Urban,86,43,42.42,112,Apparel,3,9,Sloppy Spenders
+CUST-0294,56,Female,29664,Student,Suburban,19,6,29.91,9,"Books, Apparel, Home & Kitchen",1,187,Frugal Savers
+CUST-0295,36,Male,111916,Healthcare,Urban,48,14,231.47,60,"Home & Kitchen, Books",6,50,Affluent Loyalists
+CUST-0296,44,Male,22476,Retail,Suburban,16,5,32.31,5,"Home & Kitchen, Books, Electronics",1,164,Frugal Savers
+CUST-0297,35,Female,11352,Retired,Urban,17,5,30.07,15,"Sports & Outdoors, Books",4,152,Frugal Savers
+CUST-0298,40,Male,68347,Professional,Suburban,34,25,107.16,76,Apparel,4,34,Value Seekers
+CUST-0299,59,Male,122721,Healthcare,Urban,55,22,250.96,120,"Home & Kitchen, Apparel",9,38,Affluent Loyalists
+CUST-0300,73,Female,20503,Unemployed,Suburban,11,2,40.56,5,Apparel,3,101,Frugal Savers
+CUST-0301,66,Male,111938,Executive,Urban,46,17,183.95,58,Home & Kitchen,5,49,Affluent Loyalists
+CUST-0302,18,Male,19625,Student,Suburban,24,4,28.44,6,"Electronics, Books, Apparel",2,114,Frugal Savers
+CUST-0303,56,Male,100314,Professional,Rural,65,15,296.36,96,Apparel,10,37,Affluent Loyalists
+CUST-0304,39,Female,38029,Retired,Urban,34,5,27.23,9,Books,1,149,Frugal Savers
+CUST-0305,18,Female,66378,Writer,Urban,51,26,105.39,113,Books,6,22,Value Seekers
+CUST-0306,20,Female,64304,Writer,Suburban,49,21,85.74,65,Beauty,4,54,Value Seekers
+CUST-0307,36,Male,84648,Healthcare,Urban,42,9,95.9,40,Apparel,7,19,Value Seekers
+CUST-0308,55,Male,21584,Unemployed,Urban,7,7,24.93,26,Beauty,5,146,Frugal Savers
+CUST-0309,22,Female,28819,Unemployed,Suburban,87,51,39.03,95,Beauty,1,12,Sloppy Spenders
+CUST-0310,27,Female,41585,Artist,Urban,89,43,26.66,159,"Beauty, Apparel, Books",5,18,Sloppy Spenders
+CUST-0311,21,Male,37904,Artist,Urban,87,26,65.15,94,"Beauty, Books, Apparel",5,12,Sloppy Spenders
+CUST-0312,28,Male,62554,Teacher,Suburban,38,18,88.74,67,"Apparel, Home & Kitchen",6,35,Value Seekers
+CUST-0313,51,Female,26831,Retired,Suburban,20,8,39.47,10,"Electronics, Books, Home & Kitchen",1,148,Frugal Savers
+CUST-0314,21,Male,32259,Student,Rural,72,53,43.7,150,Apparel,3,26,Sloppy Spenders
+CUST-0315,59,Female,26724,Student,Urban,15,2,29.51,3,Apparel,2,225,Frugal Savers
+CUST-0316,54,Male,69860,Teacher,Urban,58,12,97.12,56,Apparel,7,30,Value Seekers
+CUST-0317,41,Male,119666,Professional,Urban,89,39,255.36,216,"Electronics, Sports & Outdoors",9,16,Premium High-Rollers
+CUST-0318,38,Male,146000,Executive,Suburban,86,33,316.36,170,"Electronics, Home & Kitchen",9,15,Premium High-Rollers
+CUST-0319,47,Male,29783,Retired,Urban,10,8,34.58,12,Beauty,1,80,Frugal Savers
+CUST-0320,43,Male,30390,Retired,Urban,23,2,22.81,4,"Books, Apparel",3,124,Frugal Savers
+CUST-0321,19,Female,46364,Student,Urban,84,43,57.35,96,Apparel,2,19,Sloppy Spenders
+CUST-0322,37,Male,27204,Retail,Urban,17,2,25.81,7,"Books, Apparel",5,209,Frugal Savers
+CUST-0323,35,Female,141249,Professional,Suburban,87,33,269.14,150,"Books, Electronics",8,6,Premium High-Rollers
+CUST-0324,18,Female,40089,Student,Suburban,73,42,44.33,126,"Apparel, Home & Kitchen",4,12,Sloppy Spenders
+CUST-0325,25,Female,37493,Student,Suburban,74,20,48.88,57,Electronics,3,11,Sloppy Spenders
+CUST-0326,47,Female,24714,Unemployed,Urban,16,3,16.88,9,"Home & Kitchen, Books",4,150,Frugal Savers
+CUST-0327,45,Female,98405,Executive,Rural,53,16,249.72,87,Electronics,8,72,Affluent Loyalists
+CUST-0328,46,Female,118104,Executive,Urban,53,7,238.92,32,"Books, Sports & Outdoors",7,47,Affluent Loyalists
+CUST-0329,58,Male,18606,Unemployed,Suburban,1,7,31.95,9,"Apparel, Books, Home & Kitchen",1,105,Frugal Savers
+CUST-0330,40,Male,109016,Executive,Suburban,65,11,296.14,52,"Sports & Outdoors, Home & Kitchen",7,26,Affluent Loyalists
+CUST-0331,67,Female,25109,Student,Suburban,22,1,10.86,3,Books,4,149,Frugal Savers
+CUST-0332,59,Female,29064,Retired,Suburban,3,4,38.79,7,Apparel,1,176,Frugal Savers
+CUST-0333,24,Male,38771,Unemployed,Urban,92,43,61.32,127,Beauty,4,9,Sloppy Spenders
+CUST-0334,42,Male,39751,Student,Rural,21,4,37.38,6,Apparel,2,115,Frugal Savers
+CUST-0335,19,Female,66987,Teacher,Urban,45,17,93.98,76,Beauty,6,50,Value Seekers
+CUST-0336,29,Female,129939,Engineer,Suburban,86,44,284.1,211,"Apparel, Electronics, Beauty",8,18,Premium High-Rollers
+CUST-0337,33,Male,23244,Retail,Urban,16,2,22.21,6,"Books, Home & Kitchen, Apparel",4,91,Frugal Savers
+CUST-0338,18,Male,36787,Unemployed,Urban,82,37,38.4,62,"Apparel, Books",2,19,Sloppy Spenders
+CUST-0339,58,Female,37624,Unemployed,Rural,23,9,28.4,17,"Books, Electronics",1,188,Frugal Savers
+CUST-0340,31,Male,114141,Executive,Suburban,46,14,230.77,55,Apparel,6,52,Affluent Loyalists
+CUST-0341,48,Female,23052,Retired,Urban,22,8,25.23,33,Books,6,126,Frugal Savers
+CUST-0342,42,Male,125784,Professional,Suburban,86,32,425.26,184,"Apparel, Electronics, Home & Kitchen",10,13,Premium High-Rollers
+CUST-0343,32,Female,63956,Professional,Urban,44,14,97.19,50,"Apparel, Home & Kitchen",6,35,Value Seekers
+CUST-0344,58,Male,122960,Executive,Rural,64,16,282.16,74,"Sports & Outdoors, Home & Kitchen, Electronics",7,50,Affluent Loyalists
+CUST-0345,40,Male,70439,Writer,Rural,61,21,105.12,83,"Books, Beauty",5,36,Value Seekers
+CUST-0346,39,Female,135255,Executive,Urban,82,35,300.69,142,"Beauty, Electronics",7,1,Premium High-Rollers
+CUST-0347,68,Male,24368,Retired,Rural,10,3,28.14,7,"Books, Beauty",3,155,Frugal Savers
+CUST-0348,66,Female,34898,Student,Suburban,22,9,32.31,14,Electronics,1,90,Frugal Savers
+CUST-0349,44,Female,71197,Teacher,Suburban,41,26,78.55,106,"Apparel, Beauty",7,36,Value Seekers
+CUST-0350,52,Male,139565,Professional,Suburban,90,40,265.27,201,"Electronics, Home & Kitchen",9,11,Premium High-Rollers
+CUST-0351,22,Male,34907,Artist,Urban,80,36,36.8,120,"Apparel, Books",5,16,Sloppy Spenders
+CUST-0352,49,Female,115618,Professional,Urban,79,25,336.52,134,Apparel,8,13,Premium High-Rollers
+CUST-0353,33,Female,31507,Retail,Urban,1,10,36.68,11,Books,1,257,Frugal Savers
+CUST-0354,34,Female,45773,Unemployed,Rural,76,57,49.15,186,Apparel,5,25,Sloppy Spenders
+CUST-0355,32,Female,24846,Retail,Suburban,19,5,21.49,16,"Books, Apparel",4,109,Frugal Savers
+CUST-0356,36,Male,139557,Professional,Suburban,79,41,317.07,197,"Apparel, Electronics",8,6,Premium High-Rollers
+CUST-0357,32,Male,38314,Unemployed,Urban,12,6,36.33,14,"Books, Apparel, Sports & Outdoors",2,188,Frugal Savers
+CUST-0358,37,Female,117854,Professional,Urban,48,12,225.65,53,"Beauty, Sports & Outdoors",7,32,Affluent Loyalists
+CUST-0359,47,Male,132050,Professional,Urban,95,34,391.04,165,"Electronics, Home & Kitchen",8,8,Premium High-Rollers
+CUST-0360,51,Female,21189,Student,Suburban,7,3,36.69,6,Books,2,153,Frugal Savers
+CUST-0361,50,Male,62876,Professional,Urban,50,20,112.19,44,Beauty,2,29,Value Seekers
+CUST-0362,37,Male,60010,Writer,Rural,34,22,84.24,88,"Electronics, Beauty",7,36,Value Seekers
+CUST-0363,19,Male,39676,Healthcare,Rural,56,22,91.62,98,Home & Kitchen,7,36,Value Seekers
+CUST-0364,66,Male,118945,Professional,Rural,54,18,258.06,79,Electronics,6,42,Affluent Loyalists
+CUST-0365,24,Male,38205,Student,Urban,88,21,32.65,83,Beauty,5,8,Sloppy Spenders
+CUST-0366,39,Male,68216,Teacher,Suburban,42,21,89.75,94,"Books, Home & Kitchen",6,14,Value Seekers
+CUST-0367,29,Male,20516,Retired,Urban,17,6,33.47,12,Books,2,128,Frugal Savers
+CUST-0368,24,Female,35510,Artist,Rural,77,51,56.02,117,Home & Kitchen,2,10,Sloppy Spenders
+CUST-0369,73,Female,35105,Student,Urban,25,6,38.06,14,Apparel,3,151,Frugal Savers
+CUST-0370,35,Female,77826,Professional,Suburban,45,27,96.72,96,"Books, Home & Kitchen",6,16,Value Seekers
+CUST-0371,47,Male,136026,Executive,Urban,100,36,296.58,196,Electronics,9,11,Premium High-Rollers
+CUST-0372,45,Female,31966,Unemployed,Rural,9,7,22.27,14,Home & Kitchen,3,196,Frugal Savers
+CUST-0373,24,Female,123896,Executive,Suburban,90,21,373.45,112,Apparel,9,17,Premium High-Rollers
+CUST-0374,32,Female,75309,Teacher,Rural,44,11,92.45,43,Apparel,5,26,Value Seekers
+CUST-0375,59,Male,157502,Engineer,Urban,83,22,316.03,120,"Electronics, Home & Kitchen",9,7,Premium High-Rollers
+CUST-0376,30,Male,69154,Healthcare,Urban,50,22,106.83,103,Books,7,28,Value Seekers
+CUST-0377,34,Male,111373,Executive,Urban,70,17,246.83,68,"Home & Kitchen, Electronics",7,1,Affluent Loyalists
+CUST-0378,39,Male,28303,Student,Urban,31,3,26.28,5,"Apparel, Electronics",1,84,Frugal Savers
+CUST-0379,46,Male,35106,Unemployed,Urban,23,5,25.67,10,Sports & Outdoors,3,134,Frugal Savers
+CUST-0380,52,Male,101873,Healthcare,Suburban,59,13,258.06,50,Home & Kitchen,6,32,Affluent Loyalists
+CUST-0381,38,Male,101962,Professional,Rural,83,26,246.2,142,Electronics,9,12,Premium High-Rollers
+CUST-0382,31,Male,42950,Unemployed,Urban,94,35,49.75,94,Beauty,4,11,Sloppy Spenders
+CUST-0383,20,Male,66244,Teacher,Rural,55,27,100.02,108,"Electronics, Books",6,27,Value Seekers
+CUST-0384,38,Male,29607,Unemployed,Urban,13,4,40.6,12,Books,4,157,Frugal Savers
+CUST-0385,52,Female,57423,Teacher,Suburban,44,18,95.03,84,Electronics,8,18,Value Seekers
+CUST-0386,46,Female,109387,Healthcare,Rural,52,23,276.84,108,Books,8,52,Affluent Loyalists
+CUST-0387,53,Male,26276,Retail,Rural,21,7,25.42,25,"Books, Home & Kitchen",5,175,Frugal Savers
+CUST-0388,29,Male,33434,Unemployed,Urban,92,41,50.03,121,Beauty,3,7,Sloppy Spenders
+CUST-0389,50,Female,119668,Professional,Urban,83,18,297.84,105,"Beauty, Electronics",10,1,Premium High-Rollers
+CUST-0390,40,Female,96954,Executive,Suburban,49,7,268.42,36,Electronics,8,36,Affluent Loyalists
+CUST-0391,30,Male,43954,Healthcare,Urban,52,30,70.54,110,Apparel,6,22,Value Seekers
+CUST-0392,42,Male,72906,Teacher,Suburban,53,20,110.45,69,Electronics,4,39,Value Seekers
+CUST-0393,18,Male,51337,Artist,Suburban,86,45,44.42,87,"Apparel, Beauty",2,13,Sloppy Spenders
+CUST-0394,34,Female,118772,Professional,Suburban,60,17,321.83,102,"Electronics, Home & Kitchen",10,34,Affluent Loyalists
+CUST-0395,36,Male,56870,Professional,Urban,59,23,107.2,87,"Sports & Outdoors, Beauty",5,47,Value Seekers
+CUST-0396,18,Female,42519,Student,Urban,82,31,40.61,59,"Home & Kitchen, Sports & Outdoors",1,6,Sloppy Spenders
+CUST-0397,52,Male,103923,Professional,Urban,68,12,209.82,53,Home & Kitchen,7,31,Affluent Loyalists
+CUST-0398,55,Female,17599,Student,Urban,21,6,26.61,14,Books,3,151,Frugal Savers
+CUST-0399,34,Female,34832,Artist,Rural,85,39,52.38,91,Apparel,2,28,Sloppy Spenders
+CUST-0400,48,Female,112979,Healthcare,Suburban,55,16,256.05,64,Home & Kitchen,6,45,Affluent Loyalists
+CUST-0401,39,Female,121771,Professional,Suburban,95,34,299.53,161,Apparel,8,12,Premium High-Rollers
+CUST-0402,39,Female,120245,Professional,Urban,91,34,286.82,201,"Apparel, Electronics",9,15,Premium High-Rollers
+CUST-0403,41,Female,77929,Teacher,Rural,43,25,120.39,111,"Sports & Outdoors, Beauty",6,24,Value Seekers
+CUST-0404,33,Female,42263,Student,Urban,85,41,42.89,141,"Apparel, Beauty",5,17,Sloppy Spenders
+CUST-0405,28,Female,44703,Student,Urban,90,35,36.84,114,Apparel,5,1,Sloppy Spenders
+CUST-0406,48,Female,100806,Professional,Urban,43,16,211.79,75,"Apparel, Home & Kitchen",7,30,Affluent Loyalists
+CUST-0407,43,Female,123305,Executive,Urban,86,37,361.62,172,Apparel,7,10,Premium High-Rollers
+CUST-0408,39,Male,73493,Writer,Urban,42,20,130.72,70,"Sports & Outdoors, Home & Kitchen",6,27,Value Seekers
+CUST-0409,39,Female,110747,Executive,Rural,56,10,244.74,47,Electronics,8,50,Affluent Loyalists
+CUST-0410,26,Female,29934,Artist,Urban,78,59,48.46,234,Electronics,5,20,Sloppy Spenders
+CUST-0411,25,Male,28044,Unemployed,Suburban,100,45,51.76,110,"Beauty, Apparel",3,9,Sloppy Spenders
+CUST-0412,24,Female,28306,Unemployed,Urban,89,40,54.39,96,Beauty,3,5,Sloppy Spenders
+CUST-0413,46,Female,104114,Executive,Urban,76,30,338.45,172,Electronics,9,8,Premium High-Rollers
+CUST-0414,61,Male,133275,Healthcare,Rural,67,19,251.98,85,"Home & Kitchen, Electronics",8,52,Affluent Loyalists
+CUST-0415,44,Female,57204,Professional,Urban,52,28,107.34,120,"Beauty, Apparel",7,41,Value Seekers
+CUST-0416,38,Male,22611,Student,Suburban,13,4,20.68,4,Electronics,1,146,Frugal Savers
+CUST-0417,59,Male,112640,Executive,Suburban,58,16,252.34,71,Electronics,7,61,Affluent Loyalists
+CUST-0418,39,Male,78841,Healthcare,Urban,51,22,94.86,87,Apparel,5,32,Value Seekers
+CUST-0419,36,Female,129134,Engineer,Urban,97,44,408.96,253,Apparel,10,24,Premium High-Rollers
+CUST-0420,41,Female,77997,Teacher,Urban,42,23,94.63,80,"Apparel, Beauty",5,25,Value Seekers
+CUST-0421,21,Female,36591,Retired,Rural,13,5,32.55,12,Apparel,2,110,Frugal Savers
+CUST-0422,30,Male,43758,Writer,Suburban,39,25,107.06,57,"Electronics, Books",3,21,Value Seekers
+CUST-0423,51,Male,117874,Professional,Urban,60,17,225.2,78,"Electronics, Books, Apparel",8,45,Affluent Loyalists
+CUST-0424,21,Male,45808,Retail,Rural,74,31,23.22,53,"Books, Beauty, Electronics",2,16,Sloppy Spenders
+CUST-0425,43,Male,112360,Healthcare,Suburban,55,11,224.27,49,"Electronics, Home & Kitchen",6,49,Affluent Loyalists
+CUST-0426,18,Male,34519,Artist,Rural,75,51,46.17,230,Beauty,7,13,Sloppy Spenders
+CUST-0427,43,Female,151133,Professional,Suburban,100,33,334.08,176,Beauty,9,15,Premium High-Rollers
+CUST-0428,48,Male,133127,Engineer,Rural,91,43,294.16,219,"Books, Electronics",9,22,Premium High-Rollers
+CUST-0429,30,Female,26135,Student,Rural,91,53,38.71,156,Apparel,3,7,Sloppy Spenders
+CUST-0430,47,Female,121424,Professional,Suburban,78,17,239.32,93,"Electronics, Sports & Outdoors",8,33,Affluent Loyalists
+CUST-0431,68,Male,30703,Retail,Suburban,20,6,10.93,16,Books,4,156,Frugal Savers
+CUST-0432,25,Male,36098,Unemployed,Suburban,79,49,49.0,92,Apparel,2,11,Sloppy Spenders
+CUST-0433,40,Female,70890,Healthcare,Suburban,44,13,76.71,40,"Home & Kitchen, Beauty, Sports & Outdoors",5,22,Value Seekers
+CUST-0434,35,Male,105936,Engineer,Suburban,80,29,382.16,162,"Electronics, Apparel",10,9,Premium High-Rollers
+CUST-0435,40,Female,135137,Executive,Suburban,82,41,337.28,235,"Electronics, Books",9,8,Premium High-Rollers
+CUST-0436,23,Male,30919,Retail,Suburban,90,55,21.86,186,"Apparel, Books",5,19,Sloppy Spenders
+CUST-0437,40,Male,113578,Executive,Suburban,84,40,250.1,198,"Apparel, Electronics",8,16,Premium High-Rollers
+CUST-0438,37,Male,63713,Teacher,Urban,50,15,94.87,51,"Electronics, Home & Kitchen",5,18,Value Seekers
+CUST-0439,36,Male,68252,Healthcare,Suburban,45,14,67.3,49,Electronics,5,30,Value Seekers
+CUST-0440,34,Female,64601,Healthcare,Suburban,42,27,99.8,69,Apparel,4,36,Value Seekers
+CUST-0441,40,Female,61406,Teacher,Urban,53,19,78.43,56,"Home & Kitchen, Electronics",4,32,Value Seekers
+CUST-0442,22,Female,34321,Artist,Urban,86,57,40.45,156,"Beauty, Electronics",3,6,Sloppy Spenders
+CUST-0443,39,Female,63220,Writer,Urban,56,23,82.72,86,Books,6,40,Value Seekers
+CUST-0444,36,Female,119126,Professional,Suburban,37,12,297.05,68,Books,9,59,Affluent Loyalists
+CUST-0445,44,Male,122744,Executive,Urban,49,19,232.23,123,Apparel,10,20,Affluent Loyalists
+CUST-0446,20,Female,35307,Artist,Suburban,68,51,65.7,161,"Home & Kitchen, Apparel",5,1,Sloppy Spenders
+CUST-0447,55,Female,29944,Retired,Rural,19,1,42.32,2,"Apparel, Books",2,178,Frugal Savers
+CUST-0448,41,Female,124001,Executive,Urban,83,34,344.51,154,"Electronics, Apparel",8,10,Premium High-Rollers
+CUST-0449,38,Female,64934,Teacher,Rural,57,24,94.54,79,Books,5,17,Value Seekers
+CUST-0450,24,Female,31529,Student,Suburban,97,35,38.96,86,Apparel,3,6,Sloppy Spenders
+CUST-0451,38,Female,140740,Professional,Suburban,89,32,371.73,192,"Electronics, Sports & Outdoors",10,5,Premium High-Rollers
+CUST-0452,46,Female,132748,Executive,Suburban,84,40,327.93,198,"Apparel, Electronics",7,18,Premium High-Rollers
+CUST-0453,37,Male,142798,Professional,Suburban,88,38,280.75,168,"Electronics, Apparel, Sports & Outdoors",7,12,Premium High-Rollers
+CUST-0454,46,Male,106035,Professional,Urban,52,20,313.57,106,Home & Kitchen,8,27,Affluent Loyalists
+CUST-0455,40,Male,69394,Healthcare,Urban,47,21,141.47,83,"Apparel, Books, Beauty",5,35,Value Seekers
+CUST-0456,37,Male,23732,Student,Suburban,23,6,39.32,15,Books,3,120,Frugal Savers
+CUST-0457,65,Male,89532,Professional,Urban,53,11,305.03,60,Home & Kitchen,8,35,Affluent Loyalists
+CUST-0458,41,Female,37792,Unemployed,Urban,23,5,31.77,13,Books,4,83,Frugal Savers
+CUST-0459,25,Female,25427,Unemployed,Suburban,74,25,52.21,57,Electronics,3,35,Sloppy Spenders
+CUST-0460,29,Female,58552,Professional,Urban,53,28,133.96,104,Home & Kitchen,6,36,Value Seekers
+CUST-0461,21,Female,27584,Retail,Rural,87,34,31.4,110,"Apparel, Home & Kitchen",5,18,Sloppy Spenders
+CUST-0462,53,Male,65244,Healthcare,Urban,45,23,111.17,111,"Beauty, Apparel",7,31,Value Seekers
+CUST-0463,48,Male,136710,Professional,Urban,88,28,321.06,132,"Beauty, Sports & Outdoors",8,13,Premium High-Rollers
+CUST-0464,39,Female,32787,Student,Rural,5,7,21.21,18,Books,4,157,Frugal Savers
+CUST-0465,36,Female,113079,Professional,Urban,54,8,186.59,38,Beauty,7,69,Affluent Loyalists
+CUST-0466,48,Female,36144,Student,Rural,34,11,35.66,17,Books,2,140,Frugal Savers
+CUST-0467,41,Female,71789,Writer,Suburban,55,20,88.47,98,"Electronics, Home & Kitchen",7,14,Value Seekers
+CUST-0468,23,Female,24279,Student,Rural,83,67,53.95,211,Beauty,4,20,Sloppy Spenders
+CUST-0469,56,Female,22511,Retired,Rural,31,8,24.22,13,Books,1,253,Frugal Savers
+CUST-0470,23,Female,47723,Student,Suburban,81,35,45.41,112,"Apparel, Sports & Outdoors",4,12,Sloppy Spenders
+CUST-0471,34,Male,24727,Student,Urban,14,8,33.49,20,Books,3,158,Frugal Savers
+CUST-0472,43,Female,147101,Executive,Suburban,82,34,337.86,175,"Apparel, Sports & Outdoors",9,17,Premium High-Rollers
+CUST-0473,38,Male,62224,Writer,Rural,57,22,77.17,68,Beauty,5,37,Value Seekers
+CUST-0474,60,Female,31531,Unemployed,Urban,25,8,37.75,17,Books,2,242,Frugal Savers
+CUST-0475,22,Female,44400,Student,Suburban,80,46,45.09,128,Books,4,15,Sloppy Spenders
+CUST-0476,44,Male,69800,Teacher,Suburban,47,17,111.46,69,"Apparel, Home & Kitchen",7,25,Value Seekers
+CUST-0477,22,Female,38870,Artist,Suburban,81,44,45.64,102,Apparel,3,21,Sloppy Spenders
+CUST-0478,56,Male,106275,Healthcare,Urban,39,16,248.79,72,"Sports & Outdoors, Electronics",8,46,Affluent Loyalists
+CUST-0479,38,Male,30876,Unemployed,Urban,19,7,36.7,15,"Home & Kitchen, Books",2,181,Frugal Savers
+CUST-0480,78,Male,20960,Retail,Rural,22,3,38.51,5,Books,1,170,Frugal Savers
+CUST-0481,62,Male,134906,Executive,Suburban,61,15,294.18,72,Books,8,51,Affluent Loyalists
+CUST-0482,60,Male,123078,Professional,Rural,49,15,278.67,73,Sports & Outdoors,7,44,Affluent Loyalists
+CUST-0483,33,Female,37594,Student,Urban,25,6,26.52,10,Books,2,169,Frugal Savers
+CUST-0484,58,Male,113792,Executive,Suburban,49,13,269.24,52,Sports & Outdoors,6,39,Affluent Loyalists
+CUST-0485,31,Female,37718,Student,Suburban,92,43,24.68,99,Home & Kitchen,2,8,Sloppy Spenders
+CUST-0486,42,Female,33784,Retired,Urban,17,1,45.62,2,"Books, Apparel",2,116,Frugal Savers
+CUST-0487,38,Male,80564,Teacher,Urban,51,16,120.92,44,Home & Kitchen,4,27,Value Seekers
+CUST-0488,59,Male,94834,Professional,Urban,41,15,279.22,88,"Electronics, Home & Kitchen",10,53,Affluent Loyalists
+CUST-0489,36,Female,151728,Professional,Rural,87,39,369.78,222,Books,9,10,Premium High-Rollers
+CUST-0490,23,Female,23591,Retail,Urban,87,48,38.68,138,Beauty,4,12,Sloppy Spenders
+CUST-0491,52,Male,138311,Executive,Suburban,80,19,288.08,95,Electronics,9,14,Premium High-Rollers
+CUST-0492,37,Female,71931,Writer,Urban,46,24,116.1,62,"Home & Kitchen, Apparel",4,21,Value Seekers
+CUST-0493,33,Male,64276,Healthcare,Urban,40,28,110.17,114,Sports & Outdoors,6,37,Value Seekers
+CUST-0494,35,Female,128833,Professional,Urban,85,28,336.84,144,"Home & Kitchen, Electronics, Beauty",9,16,Premium High-Rollers
+CUST-0495,33,Male,76348,Teacher,Urban,42,23,103.53,102,"Apparel, Books",6,41,Value Seekers
+CUST-0496,70,Female,111512,Executive,Urban,62,20,229.26,90,"Home & Kitchen, Electronics",8,28,Affluent Loyalists
+CUST-0497,27,Female,27327,Retail,Suburban,80,35,54.51,42,Beauty,1,26,Sloppy Spenders
+CUST-0498,35,Female,63567,Teacher,Urban,47,21,96.26,80,"Sports & Outdoors, Apparel, Electronics",6,25,Value Seekers
+CUST-0499,40,Female,103792,Engineer,Suburban,84,45,333.6,237,Electronics,8,13,Premium High-Rollers
+CUST-0500,53,Female,27920,Retired,Urban,17,4,14.29,5,"Books, Apparel",1,235,Frugal Savers
+CUST-0501,23,Female,38657,Student,Suburban,90,48,43.73,184,Apparel,5,1,Sloppy Spenders
+CUST-0502,46,Male,77065,Professional,Urban,50,32,73.42,121,"Apparel, Home & Kitchen",5,28,Value Seekers
+CUST-0503,18,Female,33309,Unemployed,Suburban,78,50,48.46,155,Beauty,5,14,Sloppy Spenders
+CUST-0504,36,Male,67177,Professional,Suburban,52,19,97.73,76,Electronics,6,29,Value Seekers
+CUST-0505,21,Female,37761,Student,Suburban,92,36,31.94,86,Beauty,2,7,Sloppy Spenders
+CUST-0506,46,Female,126758,Professional,Rural,81,21,305.66,108,Electronics,8,11,Premium High-Rollers
+CUST-0507,26,Female,37080,Retail,Rural,82,47,30.58,118,Beauty,4,6,Sloppy Spenders
+CUST-0508,19,Male,25544,Unemployed,Urban,91,36,46.24,105,Beauty,3,6,Sloppy Spenders
+CUST-0509,43,Male,133744,Professional,Urban,89,37,287.44,196,Electronics,8,13,Premium High-Rollers
+CUST-0510,39,Male,70377,Teacher,Urban,42,14,96.82,64,Home & Kitchen,7,27,Value Seekers
+CUST-0511,49,Female,76680,Professional,Suburban,65,19,115.95,62,"Beauty, Apparel",4,28,Value Seekers
+CUST-0512,38,Male,130739,Executive,Rural,89,38,292.16,235,Electronics,10,4,Premium High-Rollers
+CUST-0513,25,Male,26788,Unemployed,Suburban,81,36,50.39,106,Beauty,4,19,Sloppy Spenders
+CUST-0514,48,Male,37242,Retail,Suburban,30,4,36.56,4,Home & Kitchen,1,181,Frugal Savers
+CUST-0515,23,Male,40218,Artist,Urban,81,33,62.94,105,"Books, Apparel",4,19,Sloppy Spenders
+CUST-0516,33,Male,127100,Professional,Urban,96,34,348.29,214,"Electronics, Apparel",10,11,Premium High-Rollers
+CUST-0517,51,Female,27569,Retired,Suburban,19,9,35.09,22,"Sports & Outdoors, Books",3,184,Frugal Savers
+CUST-0518,35,Male,64913,Writer,Urban,62,24,114.0,65,"Apparel, Home & Kitchen",3,17,Value Seekers
+CUST-0519,21,Female,36107,Student,Urban,86,51,57.18,201,"Sports & Outdoors, Beauty",5,13,Sloppy Spenders
+CUST-0520,21,Male,79263,Writer,Urban,48,21,104.01,84,Apparel,6,37,Value Seekers
+CUST-0521,18,Male,37539,Artist,Urban,82,47,50.13,100,"Apparel, Beauty, Books",2,11,Sloppy Spenders
+CUST-0522,23,Male,119930,Professional,Rural,88,33,256.18,178,Electronics,9,11,Premium High-Rollers
+CUST-0523,39,Female,100504,Professional,Urban,60,13,290.81,69,Beauty,8,32,Affluent Loyalists
+CUST-0524,26,Female,41913,Artist,Suburban,66,36,35.76,85,"Electronics, Beauty",2,13,Sloppy Spenders
+CUST-0525,40,Female,115952,Executive,Rural,87,34,335.41,164,Electronics,8,9,Premium High-Rollers
+CUST-0526,44,Male,72731,Teacher,Rural,44,20,102.0,84,"Apparel, Sports & Outdoors",6,19,Value Seekers
+CUST-0527,62,Female,27676,Unemployed,Suburban,13,6,45.37,12,"Apparel, Books, Beauty",2,44,Frugal Savers
+CUST-0528,56,Male,122580,Executive,Urban,54,21,275.8,102,"Books, Apparel",8,61,Affluent Loyalists
+CUST-0529,38,Male,26876,Student,Urban,4,8,22.01,15,"Books, Home & Kitchen",1,110,Frugal Savers
+CUST-0530,68,Male,101438,Healthcare,Suburban,39,8,226.11,36,"Electronics, Apparel",8,38,Affluent Loyalists
+CUST-0531,34,Male,71021,Healthcare,Urban,55,25,66.38,102,"Electronics, Sports & Outdoors",6,34,Value Seekers
+CUST-0532,21,Male,48204,Retail,Urban,80,41,45.34,69,Beauty,1,6,Sloppy Spenders
+CUST-0533,55,Female,28940,Student,Urban,21,5,30.57,19,"Sports & Outdoors, Books",5,115,Frugal Savers
+CUST-0534,52,Female,121717,Professional,Suburban,43,10,270.62,42,"Books, Home & Kitchen",7,38,Affluent Loyalists
+CUST-0535,60,Female,14528,Student,Suburban,18,13,33.67,27,"Sports & Outdoors, Books",2,74,Frugal Savers
+CUST-0536,30,Male,31246,Unemployed,Urban,82,40,55.02,99,"Beauty, Apparel",3,14,Sloppy Spenders
+CUST-0537,80,Male,32814,Retail,Rural,40,5,27.53,7,"Beauty, Books",1,222,Frugal Savers
+CUST-0538,29,Female,68119,Professional,Urban,47,24,96.52,85,"Books, Apparel, Home & Kitchen",5,54,Value Seekers
+CUST-0539,26,Female,25267,Artist,Suburban,97,42,50.18,156,"Beauty, Apparel, Home & Kitchen",5,23,Sloppy Spenders
+CUST-0540,28,Male,36495,Unemployed,Rural,84,36,43.11,111,Apparel,4,9,Sloppy Spenders
+CUST-0541,23,Male,47851,Unemployed,Suburban,86,44,37.35,125,Apparel,4,19,Sloppy Spenders
+CUST-0542,42,Female,70759,Professional,Urban,66,24,103.94,76,Apparel,5,20,Value Seekers
+CUST-0543,35,Female,26096,Student,Urban,27,4,38.78,7,Electronics,2,108,Frugal Savers
+CUST-0544,38,Male,136485,Professional,Urban,83,22,267.14,112,Home & Kitchen,9,6,Premium High-Rollers
+CUST-0545,35,Male,33776,Retail,Suburban,20,2,33.6,2,"Home & Kitchen, Apparel",1,115,Frugal Savers
+CUST-0546,24,Female,32057,Retail,Urban,89,31,56.71,41,Beauty,1,10,Sloppy Spenders
+CUST-0547,49,Female,120319,Engineer,Rural,84,42,341.26,189,"Apparel, Electronics, Beauty",7,11,Premium High-Rollers
+CUST-0548,23,Male,50296,Unemployed,Rural,93,52,45.24,130,"Apparel, Beauty",4,22,Sloppy Spenders
+CUST-0549,41,Female,26902,Student,Urban,20,8,33.22,12,Books,2,56,Frugal Savers
+CUST-0550,26,Male,34959,Retail,Urban,87,48,27.22,181,"Beauty, Apparel",5,13,Sloppy Spenders
+CUST-0551,42,Female,29385,Retail,Suburban,20,6,25.79,15,"Books, Electronics",3,155,Frugal Savers
+CUST-0552,24,Female,24087,Retail,Rural,81,46,35.18,165,"Apparel, Beauty",6,23,Sloppy Spenders
+CUST-0553,34,Male,23795,Retired,Rural,6,7,20.69,16,Books,2,184,Frugal Savers
+CUST-0554,44,Male,40145,Teacher,Urban,58,22,91.13,104,"Electronics, Beauty",7,47,Value Seekers
+CUST-0555,28,Male,45893,Student,Urban,77,53,53.74,111,Beauty,2,13,Sloppy Spenders
+CUST-0556,30,Female,28764,Retail,Suburban,80,39,23.95,103,"Apparel, Books, Beauty",4,1,Sloppy Spenders
+CUST-0557,18,Female,75858,Healthcare,Urban,66,19,103.65,88,"Electronics, Home & Kitchen",7,14,Value Seekers
+CUST-0558,27,Male,20040,Unemployed,Rural,78,34,58.96,92,Beauty,3,23,Sloppy Spenders
+CUST-0559,38,Female,129330,Executive,Urban,96,23,320.92,115,Apparel,9,12,Premium High-Rollers
+CUST-0560,63,Female,118020,Professional,Rural,38,18,276.75,85,"Apparel, Books, Electronics",8,38,Affluent Loyalists
+CUST-0561,45,Female,75015,Writer,Urban,56,26,85.94,84,Electronics,4,9,Value Seekers
+CUST-0562,46,Male,105402,Executive,Rural,54,15,224.2,79,"Books, Home & Kitchen",8,43,Affluent Loyalists
+CUST-0563,47,Male,76223,Professional,Urban,64,10,231.47,50,Home & Kitchen,8,46,Affluent Loyalists
+CUST-0564,22,Female,40979,Artist,Urban,87,45,43.96,189,"Apparel, Beauty, Home & Kitchen",6,4,Sloppy Spenders
+CUST-0565,51,Male,66767,Professional,Suburban,54,21,130.69,94,Books,7,18,Value Seekers
+CUST-0566,54,Female,55152,Writer,Urban,49,30,111.18,124,"Apparel, Sports & Outdoors",6,28,Value Seekers
+CUST-0567,46,Female,102512,Executive,Rural,50,14,267.79,78,"Electronics, Home & Kitchen, Books",9,60,Affluent Loyalists
+CUST-0568,72,Male,118630,Executive,Rural,73,14,269.47,69,Home & Kitchen,7,81,Affluent Loyalists
+CUST-0569,50,Female,70593,Healthcare,Suburban,36,26,71.01,91,Apparel,5,35,Value Seekers
+CUST-0570,28,Female,32933,Retail,Suburban,91,40,62.14,154,Apparel,6,12,Sloppy Spenders
+CUST-0571,50,Female,124818,Executive,Suburban,51,12,209.84,57,Beauty,7,48,Affluent Loyalists
+CUST-0572,24,Female,24033,Retail,Urban,15,4,32.71,10,"Books, Electronics",3,12,Frugal Savers
+CUST-0573,47,Male,113768,Professional,Urban,83,39,321.48,227,"Sports & Outdoors, Beauty",9,12,Premium High-Rollers
+CUST-0574,27,Female,35527,Retail,Suburban,74,56,67.73,190,"Beauty, Books",4,15,Sloppy Spenders
+CUST-0575,21,Male,33501,Retail,Urban,88,36,55.44,84,"Beauty, Books",3,4,Sloppy Spenders
+CUST-0576,31,Female,81111,Writer,Suburban,56,23,91.53,61,"Books, Apparel, Beauty",4,49,Value Seekers
+CUST-0577,22,Female,27314,Student,Suburban,79,46,61.67,178,Apparel,5,24,Sloppy Spenders
+CUST-0578,32,Male,33589,Student,Suburban,23,5,23.63,7,"Books, Home & Kitchen",2,164,Frugal Savers
+CUST-0579,31,Female,38204,Retail,Suburban,88,46,51.29,85,Beauty,1,29,Sloppy Spenders
+CUST-0580,30,Female,64244,Teacher,Suburban,55,12,112.7,58,Home & Kitchen,7,30,Value Seekers
+CUST-0581,47,Female,23480,Unemployed,Rural,27,4,21.39,8,"Electronics, Beauty",3,41,Frugal Savers
+CUST-0582,56,Male,100530,Executive,Urban,56,14,253.37,68,"Books, Electronics",7,39,Affluent Loyalists
+CUST-0583,32,Female,128032,Professional,Urban,62,13,287.12,61,Electronics,7,38,Affluent Loyalists
+CUST-0584,54,Male,108259,Professional,Suburban,43,21,226.01,106,Electronics,8,42,Affluent Loyalists
+CUST-0585,43,Female,107533,Healthcare,Rural,64,17,256.65,75,Beauty,7,15,Affluent Loyalists
+CUST-0586,21,Female,39511,Retired,Urban,17,5,32.36,8,Books,2,135,Frugal Savers
+CUST-0587,58,Female,68538,Healthcare,Rural,58,16,100.42,51,Home & Kitchen,5,48,Value Seekers
+CUST-0588,64,Female,26890,Retail,Urban,25,3,29.39,3,"Books, Apparel",1,185,Frugal Savers
+CUST-0589,36,Female,120247,Professional,Suburban,47,11,265.87,47,Sports & Outdoors,7,37,Affluent Loyalists
+CUST-0590,45,Male,66139,Professional,Urban,54,20,112.14,105,Home & Kitchen,8,21,Value Seekers
+CUST-0591,42,Male,106268,Professional,Urban,61,14,273.85,71,"Home & Kitchen, Books",9,60,Affluent Loyalists
+CUST-0592,25,Male,44461,Artist,Suburban,83,26,43.91,74,"Apparel, Electronics",4,7,Sloppy Spenders
+CUST-0593,44,Female,115863,Healthcare,Urban,37,10,251.55,53,Apparel,9,50,Affluent Loyalists
+CUST-0594,44,Female,110521,Executive,Urban,63,12,271.03,45,Electronics,5,42,Affluent Loyalists
+CUST-0595,25,Male,36357,Student,Rural,79,46,37.45,109,Beauty,3,25,Sloppy Spenders
+CUST-0596,21,Female,38800,Retail,Urban,91,46,42.48,180,"Beauty, Apparel",5,10,Sloppy Spenders
+CUST-0597,28,Female,40355,Artist,Urban,100,48,38.57,82,"Beauty, Books",2,11,Sloppy Spenders
+CUST-0598,37,Male,33966,Student,Suburban,17,8,16.57,27,"Books, Home & Kitchen",5,69,Frugal Savers
+CUST-0599,36,Male,167893,Professional,Urban,95,29,225.36,135,Home & Kitchen,7,9,Premium High-Rollers
+CUST-0600,22,Male,45978,Retail,Rural,85,36,51.63,120,Electronics,5,19,Sloppy Spenders
+CUST-0601,43,Male,56096,Professional,Urban,41,20,89.43,72,"Electronics, Home & Kitchen",5,27,Value Seekers
+CUST-0602,51,Female,97487,Executive,Urban,57,8,240.62,38,Beauty,7,58,Affluent Loyalists
+CUST-0603,25,Female,41805,Retail,Suburban,91,33,38.43,115,"Apparel, Home & Kitchen",5,9,Sloppy Spenders
+CUST-0604,35,Female,80599,Healthcare,Urban,56,27,87.68,103,Apparel,5,12,Value Seekers
+CUST-0605,18,Female,45593,Artist,Suburban,96,35,45.69,112,"Electronics, Apparel",5,13,Sloppy Spenders
+CUST-0606,51,Female,118356,Professional,Urban,59,14,264.55,66,"Home & Kitchen, Apparel, Electronics",7,37,Affluent Loyalists
+CUST-0607,48,Male,119127,Executive,Suburban,88,35,281.76,214,"Apparel, Electronics",10,4,Premium High-Rollers
+CUST-0608,18,Female,21707,Unemployed,Suburban,76,47,60.39,134,Sports & Outdoors,4,11,Sloppy Spenders
+CUST-0609,42,Female,22359,Unemployed,Urban,16,8,30.86,28,"Books, Electronics",6,158,Frugal Savers
+CUST-0610,50,Female,120845,Executive,Urban,34,18,289.88,77,"Electronics, Beauty",7,43,Affluent Loyalists
+CUST-0611,48,Female,103336,Healthcare,Urban,59,21,299.18,74,"Books, Electronics",6,53,Affluent Loyalists
+CUST-0612,40,Male,139463,Professional,Suburban,92,26,335.0,140,Apparel,9,15,Premium High-Rollers
+CUST-0613,33,Female,41161,Student,Urban,6,4,32.24,10,Sports & Outdoors,4,179,Frugal Savers
+CUST-0614,72,Female,27232,Student,Rural,24,7,40.17,7,"Apparel, Books",1,177,Frugal Savers
+CUST-0615,32,Male,36182,Student,Rural,75,36,40.41,78,Beauty,2,21,Sloppy Spenders
+CUST-0616,27,Female,45720,Artist,Suburban,79,32,48.7,66,"Books, Beauty",2,6,Sloppy Spenders
+CUST-0617,24,Female,38802,Artist,Suburban,93,28,50.85,65,Electronics,3,16,Sloppy Spenders
+CUST-0618,60,Female,120920,Professional,Suburban,54,14,256.87,59,"Beauty, Electronics",7,71,Affluent Loyalists
+CUST-0619,46,Female,26329,Retail,Suburban,26,7,32.68,17,Electronics,3,140,Frugal Savers
+CUST-0620,55,Male,108011,Professional,Urban,55,17,200.9,76,"Home & Kitchen, Sports & Outdoors, Electronics",7,32,Affluent Loyalists
+CUST-0621,48,Male,19092,Retail,Suburban,24,9,28.6,31,Books,5,141,Frugal Savers
+CUST-0622,58,Female,102764,Executive,Suburban,58,21,274.95,91,"Books, Sports & Outdoors",6,40,Affluent Loyalists
+CUST-0623,41,Male,102155,Healthcare,Urban,48,14,251.8,69,Home & Kitchen,8,74,Affluent Loyalists
+CUST-0624,44,Female,54639,Healthcare,Urban,58,21,62.44,58,Home & Kitchen,4,24,Value Seekers
+CUST-0625,20,Female,40784,Artist,Suburban,85,28,35.71,58,Apparel,3,14,Sloppy Spenders
+CUST-0626,55,Female,59289,Teacher,Urban,65,21,92.92,62,"Books, Beauty",4,28,Value Seekers
+CUST-0627,46,Male,121278,Healthcare,Urban,54,19,247.24,76,Apparel,6,1,Affluent Loyalists
+CUST-0628,18,Male,30860,Student,Urban,100,48,43.03,112,Apparel,3,7,Sloppy Spenders
+CUST-0629,28,Female,33182,Artist,Urban,98,45,19.79,91,Beauty,2,1,Sloppy Spenders
+CUST-0630,31,Male,110663,Engineer,Urban,86,35,303.35,173,"Sports & Outdoors, Apparel",8,13,Premium High-Rollers
+CUST-0631,28,Male,56225,Writer,Suburban,46,19,86.93,85,Electronics,6,30,Value Seekers
+CUST-0632,35,Female,55282,Professional,Rural,50,16,110.41,54,"Home & Kitchen, Books",4,22,Value Seekers
+CUST-0633,27,Female,31755,Student,Urban,94,41,59.39,113,"Apparel, Beauty",4,21,Sloppy Spenders
+CUST-0634,45,Male,107595,Executive,Rural,59,15,267.35,70,Electronics,8,41,Affluent Loyalists
+CUST-0635,18,Male,61210,Teacher,Suburban,46,12,77.64,31,"Apparel, Home & Kitchen",3,29,Value Seekers
+CUST-0636,54,Male,23158,Retired,Urban,24,6,32.58,17,"Books, Sports & Outdoors",3,128,Frugal Savers
+CUST-0637,58,Female,98642,Healthcare,Urban,53,16,241.81,79,Beauty,8,49,Affluent Loyalists
+CUST-0638,68,Male,126728,Professional,Suburban,51,12,277.68,49,Apparel,6,51,Affluent Loyalists
+CUST-0639,23,Male,21970,Retail,Urban,11,6,34.44,17,"Books, Beauty",3,127,Frugal Savers
+CUST-0640,18,Male,47078,Retail,Rural,93,37,49.56,94,"Apparel, Beauty",4,25,Sloppy Spenders
+CUST-0641,54,Male,26484,Student,Urban,1,6,29.99,16,"Books, Apparel",3,152,Frugal Savers
+CUST-0642,36,Female,104813,Professional,Rural,46,8,262.62,43,"Books, Apparel, Home & Kitchen",9,44,Affluent Loyalists
+CUST-0643,40,Female,25320,Student,Urban,24,2,21.38,4,Sports & Outdoors,3,178,Frugal Savers
+CUST-0644,47,Female,138173,Engineer,Suburban,100,34,249.03,162,Home & Kitchen,8,15,Premium High-Rollers
+CUST-0645,52,Female,101912,Healthcare,Urban,63,14,208.34,60,"Books, Sports & Outdoors",7,1,Affluent Loyalists
+CUST-0646,24,Male,40083,Unemployed,Suburban,82,32,35.1,66,Apparel,2,11,Sloppy Spenders
+CUST-0647,44,Male,132216,Professional,Urban,87,31,362.73,169,"Electronics, Apparel, Sports & Outdoors",9,6,Premium High-Rollers
+CUST-0648,56,Female,112056,Healthcare,Suburban,60,10,226.14,46,"Home & Kitchen, Electronics",8,29,Affluent Loyalists
+CUST-0649,36,Male,130784,Executive,Urban,92,40,332.5,232,Apparel,9,11,Premium High-Rollers
+CUST-0650,48,Female,130001,Executive,Urban,58,16,305.32,78,Books,8,50,Affluent Loyalists
+CUST-0651,46,Female,24707,Student,Urban,17,8,37.76,18,"Apparel, Home & Kitchen",2,154,Frugal Savers
+CUST-0652,42,Male,63889,Healthcare,Urban,55,20,77.17,91,"Home & Kitchen, Electronics",7,11,Value Seekers
+CUST-0653,45,Female,32229,Retired,Urban,20,6,12.12,17,Home & Kitchen,4,101,Frugal Savers
+CUST-0654,20,Male,32293,Unemployed,Urban,93,41,47.6,156,Beauty,6,32,Sloppy Spenders
+CUST-0655,53,Female,79633,Teacher,Urban,46,21,79.55,74,Sports & Outdoors,5,26,Value Seekers
+CUST-0656,46,Male,33265,Unemployed,Urban,22,7,33.06,21,Books,5,160,Frugal Savers
+CUST-0657,44,Female,32546,Retired,Rural,16,6,17.23,8,"Books, Apparel",1,140,Frugal Savers
+CUST-0658,38,Female,76113,Professional,Rural,56,24,70.79,94,Electronics,5,39,Value Seekers
+CUST-0659,25,Female,20426,Student,Rural,25,5,50.28,8,"Books, Beauty",2,157,Frugal Savers
+CUST-0660,18,Female,30374,Retail,Suburban,87,41,45.93,82,"Beauty, Apparel",3,11,Sloppy Spenders
+CUST-0661,42,Male,22907,Unemployed,Suburban,24,4,35.16,7,"Beauty, Books",2,142,Frugal Savers
+CUST-0662,49,Male,99371,Executive,Suburban,48,10,271.96,56,Apparel,9,45,Affluent Loyalists
+CUST-0663,38,Male,64732,Healthcare,Urban,52,19,94.13,85,Home & Kitchen,7,25,Value Seekers
+CUST-0664,45,Male,130934,Engineer,Suburban,80,40,281.79,231,"Electronics, Apparel",10,7,Premium High-Rollers
+CUST-0665,33,Male,32447,Student,Urban,24,9,15.76,26,"Books, Home & Kitchen",4,262,Frugal Savers
+CUST-0666,45,Male,106242,Executive,Urban,25,14,191.06,58,"Electronics, Books",6,23,Affluent Loyalists
+CUST-0667,23,Female,36615,Unemployed,Suburban,81,33,27.55,61,"Electronics, Books",2,12,Sloppy Spenders
+CUST-0668,52,Female,128127,Professional,Urban,57,10,208.7,49,"Electronics, Beauty",7,32,Affluent Loyalists
+CUST-0669,42,Female,158894,Engineer,Suburban,88,42,302.6,210,"Apparel, Books, Electronics",8,5,Premium High-Rollers
+CUST-0670,36,Female,22563,Unemployed,Suburban,20,6,23.5,14,Books,2,233,Frugal Savers
+CUST-0671,41,Male,80146,Writer,Urban,48,24,95.25,61,"Home & Kitchen, Apparel",4,7,Value Seekers
+CUST-0672,25,Female,38787,Unemployed,Urban,84,41,36.94,49,"Beauty, Apparel",1,23,Sloppy Spenders
+CUST-0673,45,Female,122577,Professional,Urban,44,16,238.47,76,"Home & Kitchen, Apparel",7,83,Affluent Loyalists
+CUST-0674,54,Male,125999,Healthcare,Rural,52,10,224.35,45,Home & Kitchen,8,78,Affluent Loyalists
+CUST-0675,42,Male,63342,Teacher,Rural,63,13,76.55,41,"Apparel, Electronics, Books",5,26,Value Seekers
+CUST-0676,64,Female,118608,Executive,Urban,52,16,200.13,77,"Apparel, Beauty",7,27,Affluent Loyalists
+CUST-0677,24,Female,25998,Unemployed,Rural,77,46,50.63,126,Books,3,20,Sloppy Spenders
+CUST-0678,27,Female,71653,Professional,Suburban,62,17,70.9,61,"Apparel, Books",6,32,Value Seekers
+CUST-0679,46,Male,120825,Executive,Suburban,57,16,262.71,65,Electronics,6,28,Affluent Loyalists
+CUST-0680,46,Female,30939,Unemployed,Suburban,17,4,11.26,8,"Electronics, Books",3,201,Frugal Savers
+CUST-0681,60,Male,108998,Engineer,Suburban,87,27,383.68,146,"Apparel, Sports & Outdoors",8,4,Premium High-Rollers
+CUST-0682,43,Female,83552,Writer,Urban,49,24,85.66,104,Home & Kitchen,6,46,Value Seekers
+CUST-0683,59,Male,119851,Professional,Urban,56,6,198.3,27,Home & Kitchen,8,41,Affluent Loyalists
+CUST-0684,47,Male,134786,Engineer,Urban,70,28,237.88,156,"Apparel, Home & Kitchen",10,11,Premium High-Rollers
+CUST-0685,61,Female,97307,Healthcare,Suburban,60,18,260.02,82,"Home & Kitchen, Electronics",8,65,Affluent Loyalists
+CUST-0686,42,Female,132289,Healthcare,Suburban,37,21,255.55,109,Home & Kitchen,9,39,Affluent Loyalists
+CUST-0687,45,Male,33595,Student,Suburban,28,5,28.74,13,Books,3,76,Frugal Savers
+CUST-0688,46,Male,84623,Professional,Urban,50,15,241.72,64,Sports & Outdoors,6,17,Affluent Loyalists
+CUST-0689,45,Male,69726,Writer,Suburban,49,20,109.71,52,Apparel,3,17,Value Seekers
+CUST-0690,31,Female,35310,Retail,Suburban,85,56,53.63,119,"Apparel, Beauty",2,21,Sloppy Spenders
+CUST-0691,36,Male,33968,Unemployed,Urban,38,6,34.44,15,"Sports & Outdoors, Home & Kitchen, Electronics",4,77,Frugal Savers
+CUST-0692,45,Male,132428,Executive,Rural,47,8,189.95,38,"Home & Kitchen, Beauty, Sports & Outdoors",7,35,Affluent Loyalists
+CUST-0693,46,Male,72677,Healthcare,Urban,46,22,63.88,44,"Home & Kitchen, Apparel",3,49,Value Seekers
+CUST-0694,55,Female,94479,Executive,Urban,41,15,284.53,81,Sports & Outdoors,8,49,Affluent Loyalists
+CUST-0695,20,Male,31414,Student,Urban,24,2,24.89,3,"Books, Apparel",1,188,Frugal Savers
+CUST-0696,44,Female,136737,Engineer,Urban,83,36,352.74,184,Sports & Outdoors,8,12,Premium High-Rollers
+CUST-0697,44,Male,26352,Student,Urban,23,3,27.33,3,Apparel,1,159,Frugal Savers
+CUST-0698,25,Female,74330,Healthcare,Urban,56,20,92.87,84,"Electronics, Home & Kitchen",6,28,Value Seekers
+CUST-0699,34,Female,135738,Executive,Rural,84,39,340.01,213,Apparel,9,12,Premium High-Rollers
+CUST-0700,19,Female,33718,Retired,Rural,17,7,28.88,16,Home & Kitchen,3,139,Frugal Savers
+CUST-0701,40,Female,129098,Engineer,Suburban,91,30,255.7,167,Apparel,9,10,Premium High-Rollers
+CUST-0702,45,Male,91533,Healthcare,Urban,53,13,209.7,67,Home & Kitchen,8,66,Affluent Loyalists
+CUST-0703,59,Male,18580,Unemployed,Rural,36,3,33.03,7,"Books, Apparel, Sports & Outdoors",2,133,Frugal Savers
+CUST-0704,24,Female,22329,Student,Suburban,17,4,28.86,7,"Books, Beauty, Apparel",2,110,Frugal Savers
+CUST-0705,64,Female,38118,Unemployed,Suburban,11,9,14.41,22,"Books, Apparel",2,136,Frugal Savers
+CUST-0706,44,Female,125477,Executive,Urban,79,42,317.57,189,"Electronics, Apparel",8,16,Premium High-Rollers
+CUST-0707,29,Male,24163,Retired,Urban,40,2,31.43,2,"Books, Home & Kitchen, Sports & Outdoors",1,107,Frugal Savers
+CUST-0708,34,Male,131013,Executive,Rural,49,16,214.23,77,"Apparel, Home & Kitchen",7,61,Affluent Loyalists
+CUST-0709,25,Female,22619,Unemployed,Urban,85,43,41.19,128,Apparel,4,16,Sloppy Spenders
+CUST-0710,49,Female,116671,Healthcare,Rural,34,13,220.98,59,"Apparel, Beauty",7,43,Affluent Loyalists
+CUST-0711,40,Female,139860,Engineer,Urban,88,46,345.04,241,"Sports & Outdoors, Electronics",9,4,Premium High-Rollers
+CUST-0712,27,Male,78621,Healthcare,Urban,47,22,108.66,106,Books,7,37,Value Seekers
+CUST-0713,24,Female,43593,Unemployed,Suburban,90,45,60.85,105,Apparel,3,4,Sloppy Spenders
+CUST-0714,43,Male,149861,Engineer,Urban,86,29,319.57,143,Electronics,8,16,Premium High-Rollers
+CUST-0715,22,Female,74507,Professional,Urban,61,1,94.47,3,Books,5,30,Value Seekers
+CUST-0716,65,Female,20475,Retail,Suburban,12,6,32.74,7,"Books, Sports & Outdoors",1,152,Frugal Savers
+CUST-0717,40,Female,70486,Healthcare,Urban,45,27,82.27,89,Books,4,19,Value Seekers
+CUST-0718,28,Female,17888,Artist,Suburban,83,47,43.62,159,Apparel,4,18,Sloppy Spenders
+CUST-0719,24,Female,33952,Student,Suburban,92,42,50.25,52,Home & Kitchen,1,6,Sloppy Spenders
+CUST-0720,27,Female,23390,Student,Suburban,78,51,50.33,131,"Beauty, Electronics",3,23,Sloppy Spenders
+CUST-0721,35,Male,88576,Executive,Urban,36,19,268.93,78,"Electronics, Home & Kitchen",7,57,Affluent Loyalists
+CUST-0722,44,Female,91693,Professional,Urban,79,15,259.36,58,"Electronics, Home & Kitchen",6,63,Affluent Loyalists
+CUST-0723,34,Male,54851,Teacher,Suburban,51,19,82.46,58,Apparel,4,57,Value Seekers
+CUST-0724,39,Female,91080,Professional,Urban,87,38,331.41,204,"Sports & Outdoors, Apparel",8,16,Premium High-Rollers
+CUST-0725,53,Female,117319,Executive,Suburban,54,12,264.72,71,"Electronics, Books",9,35,Affluent Loyalists
+CUST-0726,23,Female,28921,Retail,Suburban,80,43,34.37,120,"Beauty, Apparel",4,20,Sloppy Spenders
+CUST-0727,34,Female,53449,Writer,Rural,53,26,103.81,105,"Sports & Outdoors, Books",7,45,Value Seekers
+CUST-0728,35,Male,63510,Healthcare,Urban,46,22,70.78,71,Sports & Outdoors,4,33,Value Seekers
+CUST-0729,35,Female,70601,Healthcare,Urban,43,18,91.5,80,"Beauty, Books",6,28,Value Seekers
+CUST-0730,64,Female,121147,Professional,Rural,57,12,278.99,55,"Apparel, Books",8,68,Affluent Loyalists
+CUST-0731,62,Female,120651,Professional,Rural,88,35,347.94,190,Apparel,9,17,Premium High-Rollers
+CUST-0732,59,Male,132911,Executive,Urban,44,14,284.9,56,"Electronics, Home & Kitchen",7,37,Affluent Loyalists
+CUST-0733,31,Female,67083,Teacher,Urban,44,25,74.39,54,"Home & Kitchen, Electronics",2,42,Value Seekers
+CUST-0734,47,Male,12155,Retired,Rural,13,2,33.58,4,Sports & Outdoors,3,166,Frugal Savers
+CUST-0735,29,Male,126890,Engineer,Rural,91,45,272.08,206,Electronics,8,10,Premium High-Rollers
+CUST-0736,61,Male,21381,Retired,Urban,16,5,24.61,7,"Books, Electronics",2,191,Frugal Savers
+CUST-0737,20,Male,88268,Teacher,Urban,56,17,90.77,53,"Home & Kitchen, Sports & Outdoors",5,45,Value Seekers
+CUST-0738,30,Male,115417,Engineer,Urban,88,43,250.42,226,"Electronics, Sports & Outdoors, Apparel",8,9,Premium High-Rollers
+CUST-0739,35,Female,28523,Unemployed,Urban,27,6,39.31,15,"Books, Home & Kitchen, Apparel",4,215,Frugal Savers
+CUST-0740,46,Male,27033,Retail,Urban,14,8,31.92,12,"Books, Apparel",2,168,Frugal Savers
+CUST-0741,46,Female,61090,Teacher,Urban,43,25,103.08,63,"Beauty, Sports & Outdoors",4,44,Value Seekers
+CUST-0742,40,Female,144161,Professional,Urban,88,35,391.06,147,Apparel,7,3,Premium High-Rollers
+CUST-0743,41,Male,140907,Engineer,Urban,85,39,224.36,163,"Electronics, Home & Kitchen",7,16,Premium High-Rollers
+CUST-0744,40,Female,138451,Professional,Suburban,84,25,304.64,144,Home & Kitchen,9,18,Premium High-Rollers
+CUST-0745,58,Female,124787,Executive,Urban,39,12,274.6,53,Electronics,7,33,Affluent Loyalists
+CUST-0746,57,Female,23738,Student,Urban,10,4,42.26,10,Books,4,125,Frugal Savers
+CUST-0747,58,Male,60662,Writer,Suburban,42,17,113.32,65,"Sports & Outdoors, Beauty",5,21,Value Seekers
+CUST-0748,40,Male,76846,Professional,Suburban,58,25,92.93,87,"Books, Home & Kitchen",5,19,Value Seekers
+CUST-0749,61,Male,91107,Professional,Rural,59,17,188.23,77,"Home & Kitchen, Electronics, Books",8,58,Affluent Loyalists
+CUST-0750,46,Female,139470,Professional,Urban,59,20,242.62,106,Sports & Outdoors,8,54,Affluent Loyalists
+CUST-0751,38,Male,101901,Executive,Urban,85,37,360.62,152,"Electronics, Sports & Outdoors",7,17,Premium High-Rollers
+CUST-0752,43,Female,118774,Healthcare,Urban,40,19,252.02,66,"Home & Kitchen, Apparel",6,44,Affluent Loyalists
+CUST-0753,36,Male,96084,Engineer,Suburban,77,33,303.93,175,Electronics,9,8,Premium High-Rollers
+CUST-0754,21,Female,33706,Artist,Suburban,83,42,45.78,148,"Beauty, Apparel",5,19,Sloppy Spenders
+CUST-0755,29,Female,32051,Retired,Suburban,32,4,24.06,8,"Home & Kitchen, Books",2,171,Frugal Savers
+CUST-0756,37,Female,139383,Professional,Urban,96,28,383.58,145,Electronics,9,11,Premium High-Rollers
+CUST-0757,58,Female,106757,Professional,Suburban,72,9,243.85,49,Apparel,8,2,Affluent Loyalists
+CUST-0758,23,Male,35322,Unemployed,Urban,72,48,59.86,87,"Apparel, Home & Kitchen",2,24,Sloppy Spenders
+CUST-0759,21,Male,36541,Retail,Rural,88,29,55.07,111,Beauty,5,18,Sloppy Spenders
+CUST-0760,40,Male,125235,Healthcare,Rural,42,20,245.69,91,Home & Kitchen,8,37,Affluent Loyalists
+CUST-0761,25,Female,109076,Healthcare,Urban,69,14,294.95,60,Home & Kitchen,7,21,Affluent Loyalists
+CUST-0762,22,Male,21854,Retail,Rural,75,45,42.49,153,Beauty,4,27,Sloppy Spenders
+CUST-0763,25,Female,41014,Student,Suburban,88,42,48.5,108,"Electronics, Apparel",3,12,Sloppy Spenders
+CUST-0764,29,Female,65316,Teacher,Suburban,52,29,100.57,114,Home & Kitchen,6,29,Value Seekers
+CUST-0765,28,Female,35451,Student,Rural,77,46,43.82,114,Apparel,2,5,Sloppy Spenders
+CUST-0766,35,Male,111371,Healthcare,Suburban,55,10,283.25,45,"Apparel, Electronics",8,50,Affluent Loyalists
+CUST-0767,26,Male,44282,Retail,Suburban,82,53,27.8,183,Apparel,5,23,Sloppy Spenders
+CUST-0768,20,Female,30622,Student,Suburban,76,38,42.61,103,Beauty,4,16,Sloppy Spenders
+CUST-0769,27,Male,142247,Executive,Urban,99,35,329.3,179,"Apparel, Home & Kitchen",8,10,Premium High-Rollers
+CUST-0770,42,Male,69155,Professional,Urban,49,23,96.75,87,"Apparel, Home & Kitchen, Books",6,26,Value Seekers
+CUST-0771,54,Male,29697,Unemployed,Suburban,16,1,27.61,2,Books,3,116,Frugal Savers
+CUST-0772,38,Male,113841,Healthcare,Urban,62,21,292.18,100,Home & Kitchen,7,19,Affluent Loyalists
+CUST-0773,27,Male,24933,Student,Suburban,89,60,55.62,256,Beauty,6,16,Sloppy Spenders
+CUST-0774,46,Female,73438,Professional,Urban,47,23,82.15,76,"Apparel, Electronics",5,60,Value Seekers
+CUST-0775,60,Female,105527,Executive,Urban,69,19,311.02,92,Home & Kitchen,8,44,Affluent Loyalists
+CUST-0776,18,Female,51177,Unemployed,Urban,97,40,27.18,72,Beauty,1,10,Sloppy Spenders
+CUST-0777,55,Female,34168,Unemployed,Rural,20,6,32.31,18,"Books, Electronics",4,167,Frugal Savers
+CUST-0778,43,Male,67286,Healthcare,Suburban,63,30,99.62,129,Beauty,6,20,Value Seekers
+CUST-0779,32,Male,70527,Healthcare,Suburban,54,19,84.32,74,"Books, Home & Kitchen",6,13,Value Seekers
+CUST-0780,42,Female,118370,Engineer,Rural,94,36,285.97,189,Home & Kitchen,8,9,Premium High-Rollers
+CUST-0781,46,Female,66502,Writer,Urban,44,15,100.41,70,Sports & Outdoors,7,22,Value Seekers
+CUST-0782,47,Female,133682,Engineer,Suburban,86,24,316.67,123,"Electronics, Home & Kitchen",9,16,Premium High-Rollers
+CUST-0783,41,Male,133734,Professional,Urban,46,15,261.12,86,Electronics,9,45,Affluent Loyalists
+CUST-0784,21,Male,26164,Retail,Urban,88,40,28.18,136,"Beauty, Apparel",4,4,Sloppy Spenders
+CUST-0785,50,Male,109083,Professional,Rural,59,16,275.95,82,"Apparel, Beauty",8,63,Affluent Loyalists
+CUST-0786,28,Male,52208,Unemployed,Suburban,90,40,48.73,164,Apparel,6,8,Sloppy Spenders
+CUST-0787,37,Male,115907,Executive,Urban,54,14,283.29,77,"Electronics, Home & Kitchen, Apparel",9,71,Affluent Loyalists
+CUST-0788,21,Female,49153,Unemployed,Urban,71,43,41.66,99,Beauty,3,19,Sloppy Spenders
+CUST-0789,51,Male,110031,Executive,Suburban,42,12,303.65,52,"Apparel, Electronics, Books",6,34,Affluent Loyalists
+CUST-0790,33,Female,20839,Unemployed,Urban,5,8,19.63,13,Books,2,183,Frugal Savers
+CUST-0791,63,Female,106705,Executive,Suburban,96,34,287.66,189,Electronics,9,5,Premium High-Rollers
+CUST-0792,30,Female,13139,Student,Rural,24,9,30.93,14,"Books, Home & Kitchen",1,126,Frugal Savers
+CUST-0793,24,Male,41127,Student,Rural,77,33,56.14,85,"Apparel, Electronics",4,13,Sloppy Spenders
+CUST-0794,35,Female,59638,Writer,Urban,47,27,94.73,82,"Books, Home & Kitchen",5,35,Value Seekers
+CUST-0795,44,Female,49868,Professional,Rural,43,14,83.46,56,"Beauty, Home & Kitchen, Sports & Outdoors",6,26,Value Seekers
+CUST-0796,28,Male,53193,Unemployed,Suburban,87,40,58.91,113,"Beauty, Electronics",4,24,Sloppy Spenders
+CUST-0797,56,Male,122314,Healthcare,Urban,52,14,265.8,71,Electronics,8,25,Affluent Loyalists
+CUST-0798,44,Male,122821,Engineer,Urban,91,44,299.21,198,"Beauty, Electronics, Sports & Outdoors",7,15,Premium High-Rollers
+CUST-0799,45,Female,126664,Engineer,Urban,94,33,311.38,166,"Electronics, Sports & Outdoors",8,17,Premium High-Rollers
+CUST-0800,36,Female,170231,Executive,Urban,84,42,340.41,198,"Beauty, Apparel",8,14,Premium High-Rollers
+CUST-0801,42,Female,116851,Healthcare,Suburban,56,16,254.12,89,"Sports & Outdoors, Home & Kitchen",9,50,Affluent Loyalists
+CUST-0802,41,Female,121199,Professional,Urban,83,29,264.32,131,"Apparel, Home & Kitchen",8,11,Premium High-Rollers
+CUST-0803,27,Female,62490,Writer,Urban,47,23,80.95,88,Apparel,6,31,Value Seekers
+CUST-0804,57,Female,120418,Executive,Urban,48,11,231.41,50,"Home & Kitchen, Sports & Outdoors",7,48,Affluent Loyalists
+CUST-0805,56,Female,21425,Retired,Urban,13,2,32.93,4,Apparel,2,134,Frugal Savers
+CUST-0806,56,Female,97398,Professional,Suburban,50,14,237.81,53,Books,6,42,Affluent Loyalists
+CUST-0807,21,Female,32991,Retail,Suburban,97,40,31.53,137,Beauty,4,24,Sloppy Spenders
+CUST-0808,28,Female,36962,Unemployed,Suburban,76,34,51.46,71,Beauty,2,18,Sloppy Spenders
+CUST-0809,35,Female,107903,Engineer,Rural,88,35,380.53,176,Electronics,9,8,Premium High-Rollers
+CUST-0810,58,Male,138189,Professional,Urban,64,11,253.0,48,Home & Kitchen,7,42,Affluent Loyalists
+CUST-0811,27,Female,40444,Retail,Suburban,79,29,53.83,141,"Apparel, Electronics, Beauty",7,21,Sloppy Spenders
+CUST-0812,31,Female,111449,Professional,Urban,47,19,255.81,92,Electronics,8,47,Affluent Loyalists
+CUST-0813,47,Female,18736,Retail,Suburban,25,3,34.18,5,Home & Kitchen,2,119,Frugal Savers
+CUST-0814,39,Female,66575,Healthcare,Suburban,57,19,73.33,62,Home & Kitchen,5,33,Value Seekers
+CUST-0815,26,Female,76460,Writer,Urban,61,18,95.72,70,"Electronics, Apparel",6,13,Value Seekers
+CUST-0816,32,Female,22285,Unemployed,Urban,14,4,27.94,6,"Beauty, Books",2,145,Frugal Savers
+CUST-0817,47,Female,19952,Unemployed,Suburban,19,6,32.14,17,"Books, Apparel, Sports & Outdoors",3,139,Frugal Savers
+CUST-0818,19,Male,37660,Unemployed,Urban,74,29,37.65,75,"Electronics, Apparel",4,4,Sloppy Spenders
+CUST-0819,44,Male,50053,Writer,Rural,60,27,90.43,99,Electronics,6,38,Value Seekers
+CUST-0820,28,Male,68015,Healthcare,Suburban,68,21,93.82,95,"Apparel, Home & Kitchen",7,29,Value Seekers
+CUST-0821,47,Male,111350,Engineer,Suburban,87,42,364.88,247,Beauty,10,6,Premium High-Rollers
+CUST-0822,30,Female,64914,Professional,Rural,39,26,95.06,107,Beauty,6,26,Value Seekers
+CUST-0823,43,Male,18637,Retired,Rural,27,5,40.2,16,"Books, Home & Kitchen",4,194,Frugal Savers
+CUST-0824,73,Female,26787,Unemployed,Urban,21,7,24.19,9,"Home & Kitchen, Books",1,56,Frugal Savers
+CUST-0825,57,Male,111032,Professional,Urban,58,21,231.5,110,"Home & Kitchen, Apparel",9,35,Affluent Loyalists
+CUST-0826,63,Female,23159,Unemployed,Suburban,19,7,26.26,23,Books,4,167,Frugal Savers
+CUST-0827,39,Male,137476,Executive,Urban,79,32,312.73,124,"Electronics, Apparel",6,16,Premium High-Rollers
+CUST-0828,35,Female,25473,Unemployed,Suburban,23,7,40.82,17,Sports & Outdoors,4,137,Frugal Savers
+CUST-0829,41,Male,123915,Healthcare,Rural,43,12,230.93,53,"Apparel, Home & Kitchen, Electronics",7,48,Affluent Loyalists
+CUST-0830,31,Female,100547,Professional,Suburban,57,22,260.05,106,Electronics,7,22,Affluent Loyalists
+CUST-0831,26,Male,39341,Unemployed,Suburban,86,45,45.36,69,"Books, Beauty",1,15,Sloppy Spenders
+CUST-0832,41,Male,33111,Unemployed,Urban,27,6,25.19,16,Books,4,147,Frugal Savers
+CUST-0833,36,Male,30224,Student,Urban,11,5,32.41,8,Home & Kitchen,2,79,Frugal Savers
+CUST-0834,25,Male,76107,Professional,Rural,64,27,97.47,95,"Apparel, Books",5,22,Value Seekers
+CUST-0835,37,Male,63823,Writer,Urban,62,24,92.39,70,Beauty,3,22,Value Seekers
+CUST-0836,30,Female,61062,Writer,Urban,58,24,94.71,63,Books,4,34,Value Seekers
+CUST-0837,56,Male,37627,Student,Urban,15,5,37.74,19,"Home & Kitchen, Beauty",5,178,Frugal Savers
+CUST-0838,30,Female,67673,Professional,Urban,41,19,99.53,57,Apparel,5,29,Value Seekers
+CUST-0839,28,Female,47778,Unemployed,Suburban,95,25,45.98,81,Beauty,5,26,Sloppy Spenders
+CUST-0840,26,Male,44899,Unemployed,Suburban,96,49,58.49,193,Electronics,6,16,Sloppy Spenders
+CUST-0841,35,Female,36758,Student,Suburban,26,4,25.15,7,Books,2,277,Frugal Savers
+CUST-0842,61,Female,15693,Retail,Rural,27,5,37.86,14,"Books, Apparel",3,142,Frugal Savers
+CUST-0843,48,Female,123228,Professional,Rural,45,25,291.59,118,Books,7,28,Affluent Loyalists
+CUST-0844,23,Male,52263,Professional,Suburban,52,16,90.83,51,Home & Kitchen,5,32,Value Seekers
+CUST-0845,32,Female,124676,Professional,Urban,72,37,348.67,200,"Electronics, Apparel",8,8,Premium High-Rollers
+CUST-0846,25,Male,31889,Unemployed,Urban,89,43,38.76,78,"Beauty, Apparel, Electronics",2,16,Sloppy Spenders
+CUST-0847,63,Male,109745,Professional,Urban,51,11,271.22,51,Home & Kitchen,7,37,Affluent Loyalists
+CUST-0848,49,Female,108317,Healthcare,Urban,61,20,259.92,84,"Electronics, Beauty",7,31,Affluent Loyalists
+CUST-0849,54,Female,114023,Executive,Urban,63,15,292.81,64,Electronics,7,40,Affluent Loyalists
+CUST-0850,40,Female,104544,Professional,Urban,63,14,254.44,64,"Electronics, Home & Kitchen, Apparel",7,61,Affluent Loyalists
+CUST-0851,45,Male,118033,Engineer,Rural,90,35,314.44,210,Electronics,10,9,Premium High-Rollers
+CUST-0852,41,Male,70188,Healthcare,Urban,48,20,75.25,54,Home & Kitchen,4,33,Value Seekers
+CUST-0853,44,Female,64528,Healthcare,Rural,57,28,85.33,119,Home & Kitchen,6,22,Value Seekers
+CUST-0854,59,Female,126303,Executive,Urban,90,31,255.53,175,"Home & Kitchen, Electronics",9,6,Premium High-Rollers
+CUST-0855,46,Male,137121,Professional,Urban,90,33,393.23,196,Electronics,9,7,Premium High-Rollers
+CUST-0856,47,Female,35406,Retired,Suburban,1,10,31.33,25,Electronics,3,145,Frugal Savers
+CUST-0857,40,Male,69598,Healthcare,Suburban,39,20,97.74,67,Sports & Outdoors,4,12,Value Seekers
+CUST-0858,48,Female,72506,Healthcare,Urban,48,18,106.57,65,"Electronics, Sports & Outdoors",5,34,Value Seekers
+CUST-0859,39,Male,29352,Unemployed,Urban,33,3,19.55,3,"Books, Sports & Outdoors",1,181,Frugal Savers
+CUST-0860,24,Female,32677,Unemployed,Suburban,90,48,52.97,101,Beauty,2,26,Sloppy Spenders
+CUST-0861,41,Male,136494,Engineer,Urban,88,30,299.76,147,Electronics,7,10,Premium High-Rollers
+CUST-0862,50,Female,110579,Engineer,Urban,90,35,328.69,143,"Apparel, Sports & Outdoors",7,18,Premium High-Rollers
+CUST-0863,27,Male,61773,Healthcare,Suburban,35,27,114.07,96,"Apparel, Home & Kitchen",5,27,Value Seekers
+CUST-0864,45,Female,148602,Executive,Urban,89,43,364.76,186,"Electronics, Home & Kitchen",7,16,Premium High-Rollers
+CUST-0865,18,Male,154071,Engineer,Suburban,90,36,317.53,199,Electronics,9,9,Premium High-Rollers
+CUST-0866,43,Female,57967,Writer,Urban,37,17,125.71,58,"Apparel, Beauty",4,33,Value Seekers
+CUST-0867,48,Female,115870,Executive,Urban,59,14,282.79,72,"Home & Kitchen, Beauty",8,51,Affluent Loyalists
+CUST-0868,38,Male,56867,Professional,Urban,54,21,66.18,72,Beauty,4,28,Value Seekers
+CUST-0869,38,Male,127647,Executive,Suburban,41,20,285.55,103,Electronics,8,34,Affluent Loyalists
+CUST-0870,25,Male,32608,Artist,Urban,78,38,38.34,103,"Home & Kitchen, Beauty",4,26,Sloppy Spenders
+CUST-0871,27,Male,37674,Unemployed,Rural,76,39,51.61,131,Apparel,4,16,Sloppy Spenders
+CUST-0872,49,Male,136313,Executive,Suburban,87,32,305.26,177,"Apparel, Sports & Outdoors, Electronics",10,12,Premium High-Rollers
+CUST-0873,27,Male,86568,Writer,Suburban,49,18,106.74,87,"Books, Home & Kitchen",7,17,Value Seekers
+CUST-0874,74,Male,28360,Student,Rural,27,6,21.31,18,Books,4,165,Frugal Savers
+CUST-0875,41,Female,28056,Unemployed,Suburban,22,4,31.54,8,Books,2,145,Frugal Savers
+CUST-0876,24,Female,33957,Retail,Rural,78,34,50.25,64,Home & Kitchen,1,18,Sloppy Spenders
+CUST-0877,48,Female,100354,Professional,Urban,53,20,266.08,98,Apparel,8,45,Affluent Loyalists
+CUST-0878,30,Male,113795,Healthcare,Urban,68,16,274.27,87,"Electronics, Books",9,63,Affluent Loyalists
+CUST-0879,32,Female,54780,Professional,Urban,51,14,110.35,50,Home & Kitchen,6,29,Value Seekers
+CUST-0880,38,Female,24130,Retail,Rural,14,4,19.07,7,"Apparel, Electronics",1,237,Frugal Savers
+CUST-0881,41,Female,136314,Professional,Urban,88,35,355.99,165,Books,7,22,Premium High-Rollers
+CUST-0882,25,Female,29217,Unemployed,Suburban,69,34,39.51,74,Apparel,3,7,Sloppy Spenders
+CUST-0883,21,Male,41378,Unemployed,Urban,74,58,48.82,184,Beauty,5,19,Sloppy Spenders
+CUST-0884,45,Female,34007,Student,Urban,26,8,30.35,21,Electronics,3,164,Frugal Savers
+CUST-0885,60,Female,89638,Healthcare,Suburban,65,11,269.47,57,Electronics,8,41,Affluent Loyalists
+CUST-0886,50,Female,109060,Executive,Rural,49,13,250.9,68,Home & Kitchen,8,38,Affluent Loyalists
+CUST-0887,63,Female,119136,Executive,Suburban,58,15,309.81,79,"Electronics, Home & Kitchen",8,41,Affluent Loyalists
+CUST-0888,35,Male,35410,Retired,Rural,8,1,22.73,3,Books,4,129,Frugal Savers
+CUST-0889,80,Male,26579,Retail,Urban,19,2,29.36,4,"Books, Sports & Outdoors",3,96,Frugal Savers
+CUST-0890,38,Female,135237,Engineer,Urban,89,39,328.12,196,"Apparel, Electronics",8,12,Premium High-Rollers
+CUST-0891,24,Female,28573,Student,Urban,84,40,43.41,94,"Apparel, Electronics",2,10,Sloppy Spenders
+CUST-0892,28,Female,81045,Professional,Urban,55,18,112.6,88,"Electronics, Sports & Outdoors, Apparel",7,18,Value Seekers
+CUST-0893,38,Female,137296,Professional,Urban,82,41,297.71,167,Home & Kitchen,6,14,Premium High-Rollers
+CUST-0894,20,Female,153221,Professional,Urban,87,37,277.48,197,Apparel,9,10,Premium High-Rollers
+CUST-0895,31,Male,37258,Unemployed,Urban,80,46,53.4,160,"Apparel, Beauty",4,15,Sloppy Spenders
+CUST-0896,24,Male,34583,Unemployed,Urban,79,40,57.69,116,Books,4,17,Sloppy Spenders
+CUST-0897,47,Female,107170,Professional,Rural,54,14,235.04,69,"Electronics, Home & Kitchen",7,49,Affluent Loyalists
+CUST-0898,35,Female,23342,Unemployed,Urban,42,5,28.3,16,"Books, Beauty",4,115,Frugal Savers
+CUST-0899,32,Male,56090,Writer,Rural,56,13,82.42,46,"Electronics, Beauty",6,10,Value Seekers
+CUST-0900,32,Male,76485,Writer,Urban,62,19,82.77,88,"Books, Home & Kitchen",7,22,Value Seekers
+CUST-0901,31,Female,38784,Retail,Urban,21,5,27.42,5,Books,1,163,Frugal Savers
+CUST-0902,55,Female,115071,Healthcare,Urban,34,15,216.52,77,Home & Kitchen,8,27,Affluent Loyalists
+CUST-0903,51,Female,70889,Professional,Urban,48,17,96.3,66,Electronics,5,35,Value Seekers
+CUST-0904,23,Female,31133,Retail,Suburban,15,3,34.44,4,Books,1,131,Frugal Savers
+CUST-0905,29,Female,25559,Artist,Urban,74,36,57.53,100,"Beauty, Sports & Outdoors",3,15,Sloppy Spenders
+CUST-0906,48,Male,34864,Retired,Urban,7,5,24.14,14,"Books, Sports & Outdoors",3,141,Frugal Savers
+CUST-0907,32,Female,133584,Executive,Rural,93,31,265.35,165,"Sports & Outdoors, Electronics",9,11,Premium High-Rollers
+CUST-0908,34,Female,23567,Unemployed,Rural,14,12,44.45,42,"Books, Electronics",5,135,Frugal Savers
+CUST-0909,40,Female,139127,Professional,Rural,90,34,380.38,128,Apparel,6,14,Premium High-Rollers
+CUST-0910,53,Female,22133,Student,Rural,17,7,28.81,17,Books,3,194,Frugal Savers
+CUST-0911,44,Female,119778,Healthcare,Urban,51,10,197.22,54,Home & Kitchen,8,52,Affluent Loyalists
+CUST-0912,46,Female,65224,Teacher,Urban,54,18,105.61,86,"Books, Apparel",7,29,Value Seekers
+CUST-0913,42,Female,36263,Student,Suburban,31,6,43.87,13,Beauty,2,62,Frugal Savers
+CUST-0914,34,Male,117244,Executive,Urban,61,8,296.49,41,Home & Kitchen,8,56,Affluent Loyalists
+CUST-0915,34,Female,72387,Healthcare,Suburban,37,17,87.99,63,Home & Kitchen,5,21,Value Seekers
+CUST-0916,58,Male,26266,Retired,Urban,20,6,33.68,14,Books,3,89,Frugal Savers
+CUST-0917,51,Male,17810,Unemployed,Urban,19,4,21.93,5,Beauty,1,184,Frugal Savers
+CUST-0918,43,Male,136283,Professional,Suburban,69,36,253.77,194,Home & Kitchen,9,19,Premium High-Rollers
+CUST-0919,30,Male,49627,Unemployed,Suburban,82,42,36.86,87,"Apparel, Books, Beauty",2,16,Sloppy Spenders
+CUST-0920,23,Female,67097,Writer,Rural,62,20,91.23,69,Home & Kitchen,4,26,Value Seekers
+CUST-0921,54,Male,60905,Healthcare,Urban,58,20,82.37,64,"Home & Kitchen, Sports & Outdoors",5,35,Value Seekers
+CUST-0922,28,Female,27640,Retail,Urban,72,30,44.65,111,"Beauty, Apparel",6,30,Sloppy Spenders
+CUST-0923,22,Male,37608,Student,Rural,89,39,65.35,144,"Sports & Outdoors, Beauty",6,34,Sloppy Spenders
+CUST-0924,19,Male,48446,Retail,Suburban,84,35,46.23,79,"Home & Kitchen, Apparel",3,10,Sloppy Spenders
+CUST-0925,54,Male,31188,Retired,Urban,26,6,22.44,19,Books,5,154,Frugal Savers
+CUST-0926,20,Male,44857,Retail,Rural,88,37,21.75,93,Apparel,3,22,Sloppy Spenders
+CUST-0927,56,Female,64002,Teacher,Suburban,47,29,104.94,134,Electronics,8,40,Value Seekers
+CUST-0928,48,Male,119801,Professional,Suburban,65,5,243.65,22,"Apparel, Electronics",8,9,Affluent Loyalists
+CUST-0929,64,Male,21891,Student,Urban,1,4,27.37,7,Books,2,162,Frugal Savers
+CUST-0930,28,Male,69335,Teacher,Urban,51,16,89.95,56,Home & Kitchen,5,36,Value Seekers
+CUST-0931,46,Female,122539,Executive,Urban,92,36,325.36,180,"Electronics, Home & Kitchen",8,9,Premium High-Rollers
+CUST-0932,50,Male,121484,Healthcare,Rural,54,14,259.59,75,Sports & Outdoors,9,63,Affluent Loyalists
+CUST-0933,55,Female,119526,Professional,Urban,90,31,320.8,142,Electronics,7,6,Premium High-Rollers
+CUST-0934,27,Male,34436,Artist,Suburban,77,36,58.72,84,"Apparel, Beauty, Sports & Outdoors",3,21,Sloppy Spenders
+CUST-0935,42,Male,61844,Teacher,Urban,47,22,83.11,111,"Electronics, Apparel, Home & Kitchen",8,15,Value Seekers
+CUST-0936,45,Male,23293,Retired,Rural,21,2,26.16,5,Books,3,101,Frugal Savers
+CUST-0937,50,Male,101637,Executive,Rural,66,15,243.24,74,"Sports & Outdoors, Electronics, Apparel",7,60,Affluent Loyalists
+CUST-0938,41,Male,43877,Unemployed,Rural,29,9,26.73,21,Books,3,171,Frugal Savers
+CUST-0939,35,Female,110948,Healthcare,Urban,62,20,264.93,96,"Home & Kitchen, Electronics",7,65,Affluent Loyalists
+CUST-0940,61,Male,89464,Healthcare,Suburban,40,17,229.12,65,Electronics,6,50,Affluent Loyalists
+CUST-0941,30,Female,37011,Student,Urban,89,44,55.18,102,"Books, Apparel",3,22,Sloppy Spenders
+CUST-0942,58,Female,15734,Retired,Urban,25,1,23.97,2,"Home & Kitchen, Books",3,59,Frugal Savers
+CUST-0943,26,Male,41476,Unemployed,Urban,87,29,34.55,74,"Beauty, Home & Kitchen, Books",4,14,Sloppy Spenders
+CUST-0944,25,Male,24984,Unemployed,Urban,76,42,47.57,91,Beauty,2,14,Sloppy Spenders
+CUST-0945,33,Female,98976,Healthcare,Suburban,53,19,263.91,67,"Books, Beauty",6,42,Affluent Loyalists
+CUST-0946,69,Female,29269,Retired,Urban,23,8,31.45,16,Books,3,186,Frugal Savers
+CUST-0947,40,Female,141789,Professional,Urban,95,31,398.39,181,Sports & Outdoors,9,6,Premium High-Rollers
+CUST-0948,53,Male,123066,Professional,Suburban,46,19,254.45,109,Home & Kitchen,9,28,Affluent Loyalists
+CUST-0949,40,Female,135021,Healthcare,Urban,57,11,269.31,59,Books,8,36,Affluent Loyalists
+CUST-0950,23,Male,34392,Retail,Urban,85,62,48.71,91,Apparel,1,11,Sloppy Spenders
+CUST-0951,37,Male,113163,Executive,Suburban,52,16,232.67,76,Sports & Outdoors,7,48,Affluent Loyalists
+CUST-0952,50,Female,36200,Unemployed,Suburban,25,7,40.62,14,"Books, Sports & Outdoors",3,115,Frugal Savers
+CUST-0953,54,Male,85933,Executive,Suburban,55,18,221.57,98,Apparel,9,54,Affluent Loyalists
+CUST-0954,61,Female,21859,Unemployed,Urban,31,6,33.87,14,Home & Kitchen,3,176,Frugal Savers
+CUST-0955,23,Male,29455,Student,Suburban,15,8,27.52,17,Home & Kitchen,3,153,Frugal Savers
+CUST-0956,46,Female,30717,Retired,Rural,17,8,19.62,31,Electronics,6,188,Frugal Savers
+CUST-0957,47,Female,76196,Healthcare,Suburban,44,19,115.79,71,Apparel,5,28,Value Seekers
+CUST-0958,56,Female,93605,Professional,Suburban,54,15,271.27,74,"Beauty, Electronics",7,42,Affluent Loyalists
+CUST-0959,27,Female,92031,Writer,Urban,58,25,75.45,82,Apparel,5,20,Value Seekers
+CUST-0960,39,Male,55643,Teacher,Urban,65,20,84.38,99,"Electronics, Apparel",8,38,Value Seekers
+CUST-0961,46,Female,158453,Executive,Suburban,97,37,286.46,168,"Sports & Outdoors, Apparel",7,10,Premium High-Rollers
+CUST-0962,54,Male,27469,Student,Rural,29,3,39.99,5,"Apparel, Books",2,256,Frugal Savers
+CUST-0963,46,Male,96085,Professional,Rural,44,17,283.74,61,Home & Kitchen,5,72,Affluent Loyalists
+CUST-0964,61,Male,22477,Unemployed,Suburban,26,6,29.64,10,Books,2,89,Frugal Savers
+CUST-0965,49,Male,21946,Retail,Suburban,25,5,18.11,6,"Beauty, Home & Kitchen, Books",1,167,Frugal Savers
+CUST-0966,57,Male,75837,Teacher,Urban,56,20,88.55,71,Home & Kitchen,6,49,Value Seekers
+CUST-0967,55,Female,68118,Healthcare,Suburban,55,21,93.55,53,"Apparel, Sports & Outdoors",4,33,Value Seekers
+CUST-0968,75,Female,109639,Healthcare,Suburban,48,12,295.41,63,"Apparel, Home & Kitchen, Electronics",8,33,Affluent Loyalists
+CUST-0969,24,Female,24495,Artist,Urban,92,51,34.59,138,Apparel,4,13,Sloppy Spenders
+CUST-0970,59,Female,30829,Student,Suburban,27,4,27.25,8,Home & Kitchen,3,69,Frugal Savers
+CUST-0971,38,Female,66740,Writer,Suburban,47,25,91.56,87,Home & Kitchen,5,36,Value Seekers
+CUST-0972,38,Female,60079,Healthcare,Urban,40,23,93.34,73,"Apparel, Home & Kitchen",5,44,Value Seekers
+CUST-0973,51,Female,136430,Executive,Urban,91,29,350.28,135,"Home & Kitchen, Electronics",7,7,Premium High-Rollers
+CUST-0974,62,Female,113706,Executive,Urban,58,11,254.33,50,Electronics,7,29,Affluent Loyalists
+CUST-0975,26,Female,37591,Unemployed,Urban,74,51,61.48,119,Electronics,3,31,Sloppy Spenders
+CUST-0976,20,Male,39085,Student,Urban,77,35,35.21,70,Electronics,3,23,Sloppy Spenders
+CUST-0977,50,Female,115559,Professional,Suburban,42,14,234.83,67,"Books, Apparel",8,71,Affluent Loyalists
+CUST-0978,42,Male,97145,Executive,Urban,68,18,250.62,96,"Electronics, Apparel",8,36,Affluent Loyalists
+CUST-0979,53,Female,108253,Executive,Rural,81,34,326.13,185,Electronics,8,7,Premium High-Rollers
+CUST-0980,41,Male,116097,Professional,Suburban,39,17,268.17,68,"Electronics, Books",7,22,Affluent Loyalists
+CUST-0981,50,Male,100084,Professional,Urban,94,40,276.22,228,Electronics,10,10,Premium High-Rollers
+CUST-0982,37,Female,124989,Executive,Rural,83,29,301.94,159,"Electronics, Apparel",9,15,Premium High-Rollers
+CUST-0983,65,Female,106135,Executive,Suburban,46,10,207.4,45,Sports & Outdoors,8,17,Affluent Loyalists
+CUST-0984,52,Male,136734,Professional,Urban,82,37,407.4,223,"Electronics, Sports & Outdoors",10,7,Premium High-Rollers
+CUST-0985,49,Female,132495,Engineer,Rural,89,45,295.24,229,"Electronics, Apparel",8,16,Premium High-Rollers
+CUST-0986,39,Male,39575,Retail,Urban,19,5,22.28,13,"Home & Kitchen, Books",3,212,Frugal Savers
+CUST-0987,49,Male,30850,Retired,Urban,7,3,20.52,6,"Sports & Outdoors, Books",3,189,Frugal Savers
+CUST-0988,33,Male,119549,Executive,Rural,95,34,312.28,176,Electronics,8,11,Premium High-Rollers
+CUST-0989,52,Male,101208,Healthcare,Urban,51,18,311.46,87,Electronics,8,57,Affluent Loyalists
+CUST-0990,48,Female,122464,Executive,Rural,57,16,254.68,83,Books,8,21,Affluent Loyalists
+CUST-0991,33,Female,40787,Unemployed,Suburban,78,43,32.8,143,"Beauty, Apparel",4,9,Sloppy Spenders
+CUST-0992,31,Male,24752,Unemployed,Suburban,77,47,39.9,88,"Home & Kitchen, Beauty",2,20,Sloppy Spenders
+CUST-0993,18,Male,42625,Artist,Rural,84,45,48.34,86,"Apparel, Electronics, Books",2,9,Sloppy Spenders
+CUST-0994,22,Female,35396,Artist,Urban,87,27,50.71,35,Apparel,1,29,Sloppy Spenders
+CUST-0995,42,Male,79028,Writer,Suburban,46,14,97.7,59,"Home & Kitchen, Beauty",7,19,Value Seekers
+CUST-0996,40,Female,103698,Professional,Rural,54,16,256.94,57,Books,6,58,Affluent Loyalists
+CUST-0997,68,Male,113876,Healthcare,Urban,56,12,272.32,65,"Electronics, Sports & Outdoors, Beauty",8,34,Affluent Loyalists
+CUST-0998,47,Male,102601,Engineer,Rural,83,29,334.13,155,Apparel,9,13,Premium High-Rollers
+CUST-0999,47,Male,129297,Engineer,Rural,78,41,298.27,231,"Sports & Outdoors, Books",9,14,Premium High-Rollers
+CUST-1000,30,Male,47320,Professional,Suburban,40,28,111.43,95,Apparel,5,26,Value Seekers

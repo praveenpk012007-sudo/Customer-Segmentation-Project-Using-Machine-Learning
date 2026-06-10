@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Streamlit configurations (optional, but good to ignore user specific states)
+.streamlit/runtime/
+
+# Model binaries and raw datasets (optional, but normally ignored if large; since ours are small we can commit them or ignore them. Let's keep them allowed, but ignore standard models if desired)
+# For this project, we'll keep the small models and datasets so they are available out of the box, but let's ignore large binary artifacts.
